@@ -1,0 +1,89 @@
+TThreadable
+v7
+r0
+t301949742.714132
+cCheck dependencies
+cSymLink "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/Current" A
+cSymLink "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Resources" Versions/Current/Resources
+cProcessInfoPlistFile "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/Info.plist" Info.plist
+cCopyStringsFile "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/English.lproj/InfoPlist.strings" English.lproj/InfoPlist.strings
+cTouch "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework"
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/English.lproj/InfoPlist.strings
+c000000004C4F2B3C0000000000000030
+t1280256828
+s48
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework
+t1280256942
+s136
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Resources
+t3
+s26
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/English.lproj/InfoPlist.strings
+t1280256942
+s92
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/Info.plist
+t1280256942
+s723
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/Current
+t3
+s1
+
+NInfo.plist
+c000000004C4F2B3C0000000000000357
+t1280256828
+s855
+
+CCheck dependencies
+r0
+lSLF07#2@18"Check dependencies301949742#301949742#0(0"0(0#1#0"8602821824#0"0#
+
+CCopyStringsFile "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/English.lproj/InfoPlist.strings" English.lproj/InfoPlist.strings
+s301949742.480039
+e301949742.693496
+r1
+xCopyStringsFile
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/English.lproj/InfoPlist.strings
+xEnglish.lproj/InfoPlist.strings
+lSLF07#2@36"Copy English.lproj/InfoPlist.strings301949742#301949742#0(0"0(0#0#90"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/English.lproj/InfoPlist.strings8614994784#420"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv ICONV /usr/bin/iconv    /Developer/Library/Xcode/Plug-ins/CoreBuildTasks.xcplugin/Contents/Resources/copystrings --validate --inputencoding utf-8 --outputencoding UTF-16 English.lproj/InfoPlist.strings --outdir "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/English.lproj"0#
+
+CProcessInfoPlistFile "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/Info.plist" Info.plist
+s301949742.476047
+e301949742.479948
+r1
+xProcessInfoPlistFile
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/Info.plist
+xInfo.plist
+lSLF07#2@18"Process Info.plist301949742#301949742#0(0"0(0#0#69"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Info.plist8617664256#275"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    builtin-infoPlistUtility Info.plist -expandbuildsettings -platform macosx -o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/Info.plist"0#
+
+CSymLink "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Resources" Versions/Current/Resources
+s301949742.470670
+e301949742.475961
+r1
+xSymLink
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Resources
+xVersions/Current/Resources
+lSLF07#2@109"Process /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Resources301949742#301949742#0(0"0(0#0#0"8617952320#215"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /bin/ln -sf Versions/Current/Resources "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Resources"0#
+
+CSymLink "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/Current" A
+s301949742.469847
+e301949742.473179
+r1
+xSymLink
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/Current
+xA
+lSLF07#2@116"Process /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/Current301949742#301949742#0(0"0(0#0#0"8618218080#197"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /bin/ln -sf A "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/Current"0#
+
+CTouch "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework"
+s301949742.693639
+e301949742.714068
+r1
+xTouch
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework
+lSLF07#2@97"Touch /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework301949742#301949742#0(0"0(0#0#0"8612119744#184"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /usr/bin/touch -c "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework"0#
+

@@ -1,0 +1,173 @@
+#pragma OPENCL EXTENSION cl_khr_global_int32_base_atomics : enable
+#pragma OPENCL EXTENSION cl_khr_int64_base_atomics : enable
+
+/*
+this is the structure that will be used as a block of nodes that we can use to add more nodes to a List
+*/
+struct Node32 {
+
+    //time is the time stamp of the event
+    long time;
+    //the pointer to the NSIncovation that is scheduled.
+    int pointer;
+    
+    //this is the next in the linked list
+    struct Node32 *next
+};
+
+/*
+this is the structure that will be used as a block of nodes that we can use to add more nodes to a List
+*/
+struct Node64 {
+
+    //time is the time stamp of the event
+    long time;
+    //the pointer to the NSIncovation that is scheduled.
+    long pointer;
+
+    //this is the next in the linked list
+    __global int next
+};
+
+
+/*
+    this structure will be used to allow each and every core on the device to have an individual list that it can insert into.
+*/
+struct List {
+
+    //location will be the next node that has never been touched.
+    __global int new_node;
+
+    //a linked list that contains all the nodes that we have used before, but that are currently unused
+    __global int unused;
+
+
+    // linked list to store events that are still scheduled.
+    __global int head;
+    __global int tail;
+};
+
+__kernel void testing(
+ __global struct List FEL[], __global int FEL_count
+,__global const long pointer[],__global const long time[]
+, __global int data_count
+,__global struct Node64 nodes[], __global int node_count
+,__global int locks[]){
+
+
+	const int idx_event = get_global_id(0);
+	if(idx_event >= data_count) return;
+    int idx_FEL = idx_event % FEL_count;
+
+    __global struct List *list = &(FEL[idx_FEL]);
+
+
+    int isbusy = atom_xchg(&(locks[idx_FEL]),1);
+    while(isbusy == 1){
+        idx_FEL = (idx_FEL + 1) % FEL_count;
+        list = &(FEL[idx_FEL]);
+        isbusy = atom_xchg(&locks[idx_FEL],1);
+    }
+
+  
+    int index = list->unused;
+
+    if(index == -1){
+        index = list->new_node++;
+    }else{
+        list->unused = (&(nodes[index]))->next;
+    }
+
+    __global struct Node64 *node = &(nodes[index]);
+
+
+    node->time = time[idx_event];
+    node->pointer = pointer[idx_event];
+
+//works
+    if(list->tail == -1){
+        node->next = -1;
+        list->tail = index;
+        list->head = index;
+
+//works
+    }else if( (&(nodes[list->tail]))->time <= node->time){
+
+        (&(nodes[list->tail]))->next = index;
+        node->next = -1;
+        list->tail = index;
+
+//works
+    }else if( (&(nodes[list->head]))->time >= node->time){
+        node->next = list->head;
+        list->head = index;
+
+//works
+    }else{
+
+        int temp = list->head;
+
+        __global struct Node64 *current = &(nodes[list->head]);
+        while (current->next != -1 && node->time > (&(nodes[current->next]))->time ){
+            temp = current->next;
+            current = &(nodes[temp]);
+        }      
+
+        
+        node->next = current->next;
+		current->next = index;
+
+    }
+    locks[idx_FEL] = 0;
+
+}
+
+
+__kernel void prepareEventsForRemoval(
+__global struct List FEL[], __global int FEL_count
+,__global long pointer[], __global int data_count
+,__global struct Node64 nodes[], __global int node_count
+,const long range,long* current_time,__global int* remove_count){
+
+    int idx_FEL = get_global_id(0);
+
+	__global struct List *list = &(FEL[idx_FEL]);
+        
+    if(idx_FEL == 0){
+        int temp = (&(nodes[(&(FEL[0]))->head]))->time;
+        for(int i = 1 ; i < FEL_count; i++){
+                if((&(FEL[i]))->head != -1 && temp > (&(nodes[(&(FEL[i]))->head]))->time){
+                    temp = (&(nodes[(&(FEL[i]))->head]))->time;
+                }
+        }
+		(*current_time) = temp;
+		(*remove_count) = 0;
+    }
+    barrier(CLK_GLOBAL_MEM_FENCE);
+
+    int location = list->head;
+
+    
+	int prev;
+	while(location > -1 && (*current_time) + range > (&(nodes[location]))->time){
+        int pos = atom_inc(remove_count);
+        //stops from writing out of bounds
+        if(pos >= data_count) break;
+
+        pointer[pos] = (&(nodes[location]))->pointer;
+		(&(nodes[location]))->pointer=0;
+//-1 is the max value for an unsugned long
+		(&(nodes[location]))->time=-1;
+		prev = location;
+        location = (&(nodes[location]))->next;
+	}
+	if(location != list->head){
+		(&(nodes[prev]))->next = list->unused;
+		list->unused = list->head;
+		list->head = location;
+	}
+	if(prev == list->tail){
+		list->tail = -1;
+	}
+
+}

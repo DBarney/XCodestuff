@@ -1,0 +1,69 @@
+// !$*UTF8*$!
+{
+	1D6058900D05DD3D006BFB54 /* RTSFramework */ = {
+		activeExec = 0;
+		executables = (
+			44595F441301F89700F89997 /* RTSFramework */,
+		);
+	};
+	29B97313FDCFA39411CA2CEA /* Project object */ = {
+		activeBuildConfigurationName = Debug;
+		activeExecutable = 44595F441301F89700F89997 /* RTSFramework */;
+		activeTarget = 1D6058900D05DD3D006BFB54 /* RTSFramework */;
+		addToTargets = (
+			1D6058900D05DD3D006BFB54 /* RTSFramework */,
+		);
+		codeSenseManager = 44595F571301F8B700F89997 /* Code sense */;
+		executables = (
+			44595F441301F89700F89997 /* RTSFramework */,
+		);
+		perUserDictionary = {
+			PBXPerProjectTemplateStateSaveDate = 318896279;
+			PBXWorkspaceStateSaveDate = 318896279;
+		};
+		sourceControlManager = 44595F561301F8B700F89997 /* Source Control */;
+		userBuildSettings = {
+		};
+	};
+	44595F441301F89700F89997 /* RTSFramework */ = {
+		isa = PBXExecutable;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		breakpointsEnabled = 0;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		dataTipCustomDataFormattersEnabled = 1;
+		dataTipShowTypeColumn = 1;
+		dataTipSortType = 0;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = RTSFramework;
+		showTypeColumn = 0;
+		sourceDirectories = (
+		);
+	};
+	44595F561301F8B700F89997 /* Source Control */ = {
+		isa = PBXSourceControlManager;
+		fallbackIsa = XCSourceControlManager;
+		isSCMEnabled = 0;
+		scmConfiguration = {
+			repositoryNamesForRoots = {
+				"" = "";
+			};
+		};
+	};
+	44595F571301F8B700F89997 /* Code sense */ = {
+		isa = PBXCodeSenseManager;
+		indexTemplatePath = "";
+	};
+}

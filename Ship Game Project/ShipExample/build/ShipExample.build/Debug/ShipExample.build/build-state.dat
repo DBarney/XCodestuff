@@ -1,0 +1,111 @@
+TShipExample
+v7
+r1
+
+N/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/MainWindow.xib
+c000000004A82F5820000000000001F67
+t1250096514
+s8039
+
+N/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/build/Debug/ShipExample.app
+t2
+s0
+
+N/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/build/Debug/ShipExample.app/Contents/Info.plist
+t2
+s0
+
+N/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/build/Debug/ShipExample.app/Contents/PkgInfo
+t2
+s0
+
+N/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/build/Debug/ShipExample.app/Contents/Resources/GreenDonught.png
+t2
+s0
+
+N/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/build/Debug/ShipExample.app/Contents/Resources/LightPurpleDonught.png
+t2
+s0
+
+N/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/build/Debug/ShipExample.app/Contents/Resources/MainWindow.nib
+t2
+s0
+
+N/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/build/Debug/ShipExample.app/Contents/Resources/Planet1.png
+t2
+s0
+
+N/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/build/Debug/ShipExample.app/Contents/Resources/Planet2.png
+t2
+s0
+
+N/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/build/Debug/ShipExample.app/Contents/Resources/SmallShipTrans.png
+t2
+s0
+
+N/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/build/Debug/ShipExample.app/Contents/Resources/StarfieldTest.png
+t2
+s0
+
+N/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/images/GreenDonught.png
+c00000000491C720D0000000000000816
+t1226600973
+s2070
+
+N/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/images/LightPurpleDonught.png
+c00000000492638120000000000000766
+t1227241490
+s1894
+
+N/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/images/Planet1.png
+c0000000048729F2C000000000001765B
+t1215471404
+s95835
+
+N/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/images/Planet2.png
+c000000004A1AC8F9000000000000ACED
+t1243269369
+s44269
+
+N/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/images/SmallShipTrans.png
+c000000004925EA4D000000000000197C
+t1227221581
+s6524
+
+N/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/images/StarfieldTest.png
+c000000004926250B000000000002FF6A
+t1227236619
+s196458
+
+NShipExample-Info.plist
+c000000004A82F582000000000000038D
+t1250096514
+s909
+
+CCompileXIB "/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/MainWindow.xib"
+r0
+
+CCpResource build/Debug/ShipExample.app/Contents/Resources/GreenDonught.png images/GreenDonught.png
+r0
+
+CCpResource build/Debug/ShipExample.app/Contents/Resources/LightPurpleDonught.png images/LightPurpleDonught.png
+r0
+
+CCpResource build/Debug/ShipExample.app/Contents/Resources/Planet1.png images/Planet1.png
+r0
+
+CCpResource build/Debug/ShipExample.app/Contents/Resources/Planet2.png images/Planet2.png
+r0
+
+CCpResource build/Debug/ShipExample.app/Contents/Resources/SmallShipTrans.png images/SmallShipTrans.png
+r0
+
+CCpResource build/Debug/ShipExample.app/Contents/Resources/StarfieldTest.png images/StarfieldTest.png
+r0
+
+CProcessInfoPlistFile "/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/build/Debug/ShipExample.app/Contents/Info.plist" ShipExample-Info.plist
+r0
+
+CTouch "/Users/dan353hehe/Working XCode Projects/Ship Game Project/ShipExample/build/Debug/ShipExample.app"
+r0
+

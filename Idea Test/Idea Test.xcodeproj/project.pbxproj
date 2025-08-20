@@ -1,0 +1,355 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 45;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		65A17085101BBE6000AF84B0 /* TestNumber.m in Sources */ = {isa = PBXBuildFile; fileRef = 65A17084101BBE6000AF84B0 /* TestNumber.m */; };
+		65D0E5CE101DF8F9007935A9 /* NSObject+ThreadSafe.m in Sources */ = {isa = PBXBuildFile; fileRef = 65D0E5CD101DF8F9007935A9 /* NSObject+ThreadSafe.m */; };
+		65D7C3B410224E8A00A483EE /* PointerHolder.m in Sources */ = {isa = PBXBuildFile; fileRef = 65D7C3B310224E8A00A483EE /* PointerHolder.m */; };
+		65D7C44B102257DF00A483EE /* operationTest.m in Sources */ = {isa = PBXBuildFile; fileRef = 65D7C449102257DF00A483EE /* operationTest.m */; };
+		65F87AE61031DA51006E6950 /* NSString_THREAD_SAFE_OBJECT.m in Sources */ = {isa = PBXBuildFile; fileRef = 65F87AE51031DA51006E6950 /* NSString_THREAD_SAFE_OBJECT.m */; };
+		65F87AED1031DBA1006E6950 /* NSArray_THREAD_SAFE_OBJECT.m in Sources */ = {isa = PBXBuildFile; fileRef = 65F87AEC1031DBA1006E6950 /* NSArray_THREAD_SAFE_OBJECT.m */; };
+		65F87AF11031DC20006E6950 /* NSDictionary_THREAD_SAFE_OBJECT.m in Sources */ = {isa = PBXBuildFile; fileRef = 65F87AF01031DC20006E6950 /* NSDictionary_THREAD_SAFE_OBJECT.m */; };
+		65F87AF81031DD10006E6950 /* NSMutableDictionary_THREAD_SAFE_OBJECT.m in Sources */ = {isa = PBXBuildFile; fileRef = 65F87AF71031DD10006E6950 /* NSMutableDictionary_THREAD_SAFE_OBJECT.m */; };
+		65F87AFB1031DEA6006E6950 /* NSMutableDictionary_THREAD_SAFE_OBJECT_DATA.m in Sources */ = {isa = PBXBuildFile; fileRef = 65F87AFA1031DEA6006E6950 /* NSMutableDictionary_THREAD_SAFE_OBJECT_DATA.m */; };
+		8DD76F9A0486AA7600D96B5E /* Idea Test.m in Sources */ = {isa = PBXBuildFile; fileRef = 08FB7796FE84155DC02AAC07 /* Idea Test.m */; settings = {ATTRIBUTES = (); }; };
+		8DD76F9C0486AA7600D96B5E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 08FB779EFE84155DC02AAC07 /* Foundation.framework */; };
+		8DD76F9F0486AA7600D96B5E /* Idea Test.1 in CopyFiles */ = {isa = PBXBuildFile; fileRef = C6859EA3029092ED04C91782 /* Idea Test.1 */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8DD76F9E0486AA7600D96B5E /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 8;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+				8DD76F9F0486AA7600D96B5E /* Idea Test.1 in CopyFiles */,
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		08FB7796FE84155DC02AAC07 /* Idea Test.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "Idea Test.m"; sourceTree = "<group>"; };
+		08FB779EFE84155DC02AAC07 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = /System/Library/Frameworks/Foundation.framework; sourceTree = "<absolute>"; };
+		32A70AAB03705E1F00C91783 /* Idea Test_Prefix.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "Idea Test_Prefix.pch"; sourceTree = "<group>"; };
+		6567F4E21028B1EC0003A0BA /* CMethodsFuncitionDefs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CMethodsFuncitionDefs.h; sourceTree = "<group>"; };
+		659D4DAD101F9E31004968FC /* macroFunctions.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = macroFunctions.h; sourceTree = "<group>"; };
+		65A17083101BBE6000AF84B0 /* TestNumber.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TestNumber.h; sourceTree = "<group>"; };
+		65A17084101BBE6000AF84B0 /* TestNumber.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TestNumber.m; sourceTree = "<group>"; };
+		65A172E9101BFDF600AF84B0 /* CMethods.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CMethods.h; sourceTree = "<group>"; };
+		65D0E5CC101DF860007935A9 /* NSObject+ThreadSafe.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSObject+ThreadSafe.h"; sourceTree = "<group>"; };
+		65D0E5CD101DF8F9007935A9 /* NSObject+ThreadSafe.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSObject+ThreadSafe.m"; sourceTree = "<group>"; };
+		65D7C3B210224E8A00A483EE /* PointerHolder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PointerHolder.h; sourceTree = "<group>"; };
+		65D7C3B310224E8A00A483EE /* PointerHolder.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PointerHolder.m; sourceTree = "<group>"; };
+		65D7C449102257DF00A483EE /* operationTest.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = operationTest.m; sourceTree = "<group>"; };
+		65D7C44A102257DF00A483EE /* operationTest.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = operationTest.h; sourceTree = "<group>"; };
+		65DB7FC7101E639C008EB221 /* CaseStatements.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = CaseStatements.h; sourceTree = "<group>"; };
+		65F87AE41031DA51006E6950 /* NSString_THREAD_SAFE_OBJECT.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NSString_THREAD_SAFE_OBJECT.h; sourceTree = "<group>"; };
+		65F87AE51031DA51006E6950 /* NSString_THREAD_SAFE_OBJECT.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NSString_THREAD_SAFE_OBJECT.m; sourceTree = "<group>"; };
+		65F87AEB1031DBA1006E6950 /* NSArray_THREAD_SAFE_OBJECT.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NSArray_THREAD_SAFE_OBJECT.h; sourceTree = "<group>"; };
+		65F87AEC1031DBA1006E6950 /* NSArray_THREAD_SAFE_OBJECT.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NSArray_THREAD_SAFE_OBJECT.m; sourceTree = "<group>"; };
+		65F87AEF1031DC20006E6950 /* NSDictionary_THREAD_SAFE_OBJECT.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NSDictionary_THREAD_SAFE_OBJECT.h; sourceTree = "<group>"; };
+		65F87AF01031DC20006E6950 /* NSDictionary_THREAD_SAFE_OBJECT.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NSDictionary_THREAD_SAFE_OBJECT.m; sourceTree = "<group>"; };
+		65F87AF61031DD10006E6950 /* NSMutableDictionary_THREAD_SAFE_OBJECT.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NSMutableDictionary_THREAD_SAFE_OBJECT.h; sourceTree = "<group>"; };
+		65F87AF71031DD10006E6950 /* NSMutableDictionary_THREAD_SAFE_OBJECT.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NSMutableDictionary_THREAD_SAFE_OBJECT.m; sourceTree = "<group>"; };
+		65F87AF91031DEA6006E6950 /* NSMutableDictionary_THREAD_SAFE_OBJECT_DATA.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = NSMutableDictionary_THREAD_SAFE_OBJECT_DATA.h; sourceTree = "<group>"; };
+		65F87AFA1031DEA6006E6950 /* NSMutableDictionary_THREAD_SAFE_OBJECT_DATA.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = NSMutableDictionary_THREAD_SAFE_OBJECT_DATA.m; sourceTree = "<group>"; };
+		8DD76FA10486AA7600D96B5E /* Idea Test */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "Idea Test"; sourceTree = BUILT_PRODUCTS_DIR; };
+		C6859EA3029092ED04C91782 /* Idea Test.1 */ = {isa = PBXFileReference; lastKnownFileType = text.man; path = "Idea Test.1"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8DD76F9B0486AA7600D96B5E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8DD76F9C0486AA7600D96B5E /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		08FB7794FE84155DC02AAC07 /* Idea Test */ = {
+			isa = PBXGroup;
+			children = (
+				08FB7795FE84155DC02AAC07 /* Source */,
+				C6859EA2029092E104C91782 /* Documentation */,
+				08FB779DFE84155DC02AAC07 /* External Frameworks and Libraries */,
+				1AB674ADFE9D54B511CA2CBB /* Products */,
+			);
+			name = "Idea Test";
+			sourceTree = "<group>";
+		};
+		08FB7795FE84155DC02AAC07 /* Source */ = {
+			isa = PBXGroup;
+			children = (
+				65280FF71017BAF200FA8F2F /* RollBack */,
+				32A70AAB03705E1F00C91783 /* Idea Test_Prefix.pch */,
+				08FB7796FE84155DC02AAC07 /* Idea Test.m */,
+				65A17083101BBE6000AF84B0 /* TestNumber.h */,
+				65A17084101BBE6000AF84B0 /* TestNumber.m */,
+				65D7C44A102257DF00A483EE /* operationTest.h */,
+				65D7C449102257DF00A483EE /* operationTest.m */,
+			);
+			name = Source;
+			sourceTree = "<group>";
+		};
+		08FB779DFE84155DC02AAC07 /* External Frameworks and Libraries */ = {
+			isa = PBXGroup;
+			children = (
+				08FB779EFE84155DC02AAC07 /* Foundation.framework */,
+			);
+			name = "External Frameworks and Libraries";
+			sourceTree = "<group>";
+		};
+		1AB674ADFE9D54B511CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8DD76FA10486AA7600D96B5E /* Idea Test */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		65280FF71017BAF200FA8F2F /* RollBack */ = {
+			isa = PBXGroup;
+			children = (
+				6567F4F81028B7290003A0BA /* CMETHODS */,
+				65D0E5CC101DF860007935A9 /* NSObject+ThreadSafe.h */,
+				65D0E5CD101DF8F9007935A9 /* NSObject+ThreadSafe.m */,
+				65D7C3B210224E8A00A483EE /* PointerHolder.h */,
+				65D7C3B310224E8A00A483EE /* PointerHolder.m */,
+				65F87AE31031DA18006E6950 /* Classes That Do Nothing */,
+				657E65AE102A0ADD00B5193F /* NSDictionary */,
+				657E65AF102A0AEA00B5193F /* NSData */,
+				657E65AD102A0AD700B5193F /* NSArray */,
+			);
+			name = RollBack;
+			sourceTree = "<group>";
+		};
+		6567F4F81028B7290003A0BA /* CMETHODS */ = {
+			isa = PBXGroup;
+			children = (
+				65A172E9101BFDF600AF84B0 /* CMethods.h */,
+				6567F4E21028B1EC0003A0BA /* CMethodsFuncitionDefs.h */,
+				659D4DAD101F9E31004968FC /* macroFunctions.h */,
+				65DB7FC7101E639C008EB221 /* CaseStatements.h */,
+			);
+			name = CMETHODS;
+			sourceTree = "<group>";
+		};
+		657E65AD102A0AD700B5193F /* NSArray */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = NSArray;
+			sourceTree = "<group>";
+		};
+		657E65AE102A0ADD00B5193F /* NSDictionary */ = {
+			isa = PBXGroup;
+			children = (
+				65F87AF61031DD10006E6950 /* NSMutableDictionary_THREAD_SAFE_OBJECT.h */,
+				65F87AF71031DD10006E6950 /* NSMutableDictionary_THREAD_SAFE_OBJECT.m */,
+				65F87AF91031DEA6006E6950 /* NSMutableDictionary_THREAD_SAFE_OBJECT_DATA.h */,
+				65F87AFA1031DEA6006E6950 /* NSMutableDictionary_THREAD_SAFE_OBJECT_DATA.m */,
+			);
+			name = NSDictionary;
+			sourceTree = "<group>";
+		};
+		657E65AF102A0AEA00B5193F /* NSData */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = NSData;
+			sourceTree = "<group>";
+		};
+		65F87AE31031DA18006E6950 /* Classes That Do Nothing */ = {
+			isa = PBXGroup;
+			children = (
+				65F87AF21031DC25006E6950 /* NSDictionary */,
+				65F87AEE1031DBA4006E6950 /* NSArray */,
+				65F87AEA1031DB76006E6950 /* NSString */,
+			);
+			name = "Classes That Do Nothing";
+			sourceTree = "<group>";
+		};
+		65F87AEA1031DB76006E6950 /* NSString */ = {
+			isa = PBXGroup;
+			children = (
+				65F87AE41031DA51006E6950 /* NSString_THREAD_SAFE_OBJECT.h */,
+				65F87AE51031DA51006E6950 /* NSString_THREAD_SAFE_OBJECT.m */,
+			);
+			name = NSString;
+			sourceTree = "<group>";
+		};
+		65F87AEE1031DBA4006E6950 /* NSArray */ = {
+			isa = PBXGroup;
+			children = (
+				65F87AEB1031DBA1006E6950 /* NSArray_THREAD_SAFE_OBJECT.h */,
+				65F87AEC1031DBA1006E6950 /* NSArray_THREAD_SAFE_OBJECT.m */,
+			);
+			name = NSArray;
+			sourceTree = "<group>";
+		};
+		65F87AF21031DC25006E6950 /* NSDictionary */ = {
+			isa = PBXGroup;
+			children = (
+				65F87AEF1031DC20006E6950 /* NSDictionary_THREAD_SAFE_OBJECT.h */,
+				65F87AF01031DC20006E6950 /* NSDictionary_THREAD_SAFE_OBJECT.m */,
+			);
+			name = NSDictionary;
+			sourceTree = "<group>";
+		};
+		C6859EA2029092E104C91782 /* Documentation */ = {
+			isa = PBXGroup;
+			children = (
+				C6859EA3029092ED04C91782 /* Idea Test.1 */,
+			);
+			name = Documentation;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8DD76F960486AA7600D96B5E /* Idea Test */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1DEB927408733DD40010E9CD /* Build configuration list for PBXNativeTarget "Idea Test" */;
+			buildPhases = (
+				8DD76F990486AA7600D96B5E /* Sources */,
+				8DD76F9B0486AA7600D96B5E /* Frameworks */,
+				8DD76F9E0486AA7600D96B5E /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Idea Test";
+			productInstallPath = "$(HOME)/bin";
+			productName = "Idea Test";
+			productReference = 8DD76FA10486AA7600D96B5E /* Idea Test */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		08FB7793FE84155DC02AAC07 /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = 1DEB927808733DD40010E9CD /* Build configuration list for PBXProject "Idea Test" */;
+			compatibilityVersion = "Xcode 3.1";
+			hasScannedForEncodings = 1;
+			mainGroup = 08FB7794FE84155DC02AAC07 /* Idea Test */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8DD76F960486AA7600D96B5E /* Idea Test */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8DD76F990486AA7600D96B5E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8DD76F9A0486AA7600D96B5E /* Idea Test.m in Sources */,
+				65A17085101BBE6000AF84B0 /* TestNumber.m in Sources */,
+				65D0E5CE101DF8F9007935A9 /* NSObject+ThreadSafe.m in Sources */,
+				65D7C3B410224E8A00A483EE /* PointerHolder.m in Sources */,
+				65D7C44B102257DF00A483EE /* operationTest.m in Sources */,
+				65F87AE61031DA51006E6950 /* NSString_THREAD_SAFE_OBJECT.m in Sources */,
+				65F87AED1031DBA1006E6950 /* NSArray_THREAD_SAFE_OBJECT.m in Sources */,
+				65F87AF11031DC20006E6950 /* NSDictionary_THREAD_SAFE_OBJECT.m in Sources */,
+				65F87AF81031DD10006E6950 /* NSMutableDictionary_THREAD_SAFE_OBJECT.m in Sources */,
+				65F87AFB1031DEA6006E6950 /* NSMutableDictionary_THREAD_SAFE_OBJECT_DATA.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1DEB927508733DD40010E9CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = NO;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_ENABLE_FIX_AND_CONTINUE = YES;
+				GCC_MODEL_TUNING = G5;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "Idea Test_Prefix.pch";
+				INSTALL_PATH = /usr/local/bin;
+				PRODUCT_NAME = "Idea Test";
+			};
+			name = Debug;
+		};
+		1DEB927608733DD40010E9CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_MODEL_TUNING = G5;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "Idea Test_Prefix.pch";
+				INSTALL_PATH = /usr/local/bin;
+				PRODUCT_NAME = "Idea Test";
+			};
+			name = Release;
+		};
+		1DEB927908733DD40010E9CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
+				GCC_C_LANGUAGE_STANDARD = c99;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PREBINDING = NO;
+				SDKROOT = macosx10.5;
+			};
+			name = Debug;
+		};
+		1DEB927A08733DD40010E9CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
+				GCC_C_LANGUAGE_STANDARD = c99;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				PREBINDING = NO;
+				SDKROOT = macosx10.5;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1DEB927408733DD40010E9CD /* Build configuration list for PBXNativeTarget "Idea Test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DEB927508733DD40010E9CD /* Debug */,
+				1DEB927608733DD40010E9CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1DEB927808733DD40010E9CD /* Build configuration list for PBXProject "Idea Test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DEB927908733DD40010E9CD /* Debug */,
+				1DEB927A08733DD40010E9CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 08FB7793FE84155DC02AAC07 /* Project object */;
+}

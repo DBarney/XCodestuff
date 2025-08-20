@@ -1,0 +1,317 @@
+// !$*UTF8*$!
+{
+	08FB7793FE84155DC02AAC07 /* Project object */ = {
+		activeBuildConfigurationName = Debug;
+		activeExecutable = 8964280710F018EA00298AD5 /* Idea Test */;
+		activeTarget = 8DD76F960486AA7600D96B5E /* Idea Test */;
+		codeSenseManager = 8964280E10F0190800298AD5 /* Code sense */;
+		executables = (
+			8964280710F018EA00298AD5 /* Idea Test */,
+		);
+		perUserDictionary = {
+			PBXConfiguration.PBXFileTableDataSource3.PBXFileTableDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					541,
+					20,
+					48,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXPerProjectTemplateStateSaveDate = 285793806;
+			PBXWorkspaceStateSaveDate = 285793806;
+		};
+		perUserProjectItems = {
+			893F8F4A1107AACC00ADD3C5 /* PBXTextBookmark */ = 893F8F4A1107AACC00ADD3C5 /* PBXTextBookmark */;
+			893F8F4B1107AACC00ADD3C5 /* PBXTextBookmark */ = 893F8F4B1107AACC00ADD3C5 /* PBXTextBookmark */;
+			893F8F4C1107AACC00ADD3C5 /* PBXTextBookmark */ = 893F8F4C1107AACC00ADD3C5 /* PBXTextBookmark */;
+			893F8F4D1107AACC00ADD3C5 /* PBXTextBookmark */ = 893F8F4D1107AACC00ADD3C5 /* PBXTextBookmark */;
+			893F8F4E1107AACC00ADD3C5 /* PBXTextBookmark */ = 893F8F4E1107AACC00ADD3C5 /* PBXTextBookmark */;
+			893F8F4F1107AACC00ADD3C5 /* PBXTextBookmark */ = 893F8F4F1107AACC00ADD3C5 /* PBXTextBookmark */;
+			893F8F501107AACC00ADD3C5 /* PBXTextBookmark */ = 893F8F501107AACC00ADD3C5 /* PBXTextBookmark */;
+			8964281010F0193500298AD5 /* PBXTextBookmark */ = 8964281010F0193500298AD5 /* PBXTextBookmark */;
+			8964281110F0193500298AD5 /* PBXTextBookmark */ = 8964281110F0193500298AD5 /* PBXTextBookmark */;
+			8964281210F0193500298AD5 /* PBXTextBookmark */ = 8964281210F0193500298AD5 /* PBXTextBookmark */;
+			89AB80391108DE180008973C /* PBXTextBookmark */ = 89AB80391108DE180008973C /* PBXTextBookmark */;
+			89AB803A1108DE180008973C /* PBXTextBookmark */ = 89AB803A1108DE180008973C /* PBXTextBookmark */;
+			89AB803B1108DE180008973C /* PBXTextBookmark */ = 89AB803B1108DE180008973C /* PBXTextBookmark */;
+		};
+		sourceControlManager = 8964280D10F0190800298AD5 /* Source Control */;
+		userBuildSettings = {
+		};
+	};
+	08FB7796FE84155DC02AAC07 /* Idea Test.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {719, 1131}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 1102}";
+		};
+	};
+	32A70AAB03705E1F00C91783 /* Idea Test_Prefix.pch */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {719, 373}}";
+			sepNavSelRange = "{161, 118}";
+			sepNavVisRange = "{0, 280}";
+		};
+	};
+	6567F4E21028B1EC0003A0BA /* CMethodsFuncitionDefs.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {719, 728}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{818, 849}";
+		};
+	};
+	659D4DAD101F9E31004968FC /* macroFunctions.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {719, 1027}}";
+			sepNavSelRange = "{1005, 0}";
+			sepNavVisRange = "{0, 923}";
+		};
+	};
+	65A17083101BBE6000AF84B0 /* TestNumber.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {719, 728}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 416}";
+		};
+	};
+	65A17084101BBE6000AF84B0 /* TestNumber.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {719, 429}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 414}";
+		};
+	};
+	65A172E9101BFDF600AF84B0 /* CMethods.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {838, 4602}}";
+			sepNavSelRange = "{5068, 114}";
+			sepNavVisRange = "{0, 1124}";
+		};
+	};
+	65D0E5CC101DF860007935A9 /* NSObject+ThreadSafe.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {803, 380}}";
+			sepNavSelRange = "{133, 0}";
+			sepNavVisRange = "{0, 645}";
+		};
+	};
+	65D0E5CD101DF8F9007935A9 /* NSObject+ThreadSafe.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {719, 1079}}";
+			sepNavSelRange = "{134, 28}";
+			sepNavVisRange = "{0, 433}";
+		};
+	};
+	65D7C3B210224E8A00A483EE /* PointerHolder.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {719, 380}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 364}";
+		};
+	};
+	65D7C3B310224E8A00A483EE /* PointerHolder.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {719, 1209}}";
+			sepNavSelRange = "{217, 0}";
+			sepNavVisRange = "{0, 432}";
+		};
+	};
+	65DB7FC7101E639C008EB221 /* CaseStatements.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {719, 1105}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{243, 851}";
+		};
+	};
+	893F8F4A1107AACC00ADD3C5 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 65A172E9101BFDF600AF84B0 /* CMethods.h */;
+		name = "CMethods.h: 120";
+		rLen = 114;
+		rLoc = 5068;
+		rType = 0;
+		vrLen = 1124;
+		vrLoc = 0;
+	};
+	893F8F4B1107AACC00ADD3C5 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 6567F4E21028B1EC0003A0BA /* CMethodsFuncitionDefs.h */;
+		name = "CMethodsFuncitionDefs.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 849;
+		vrLoc = 818;
+	};
+	893F8F4C1107AACC00ADD3C5 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 659D4DAD101F9E31004968FC /* macroFunctions.h */;
+		name = "macroFunctions.h: 35";
+		rLen = 0;
+		rLoc = 1005;
+		rType = 0;
+		vrLen = 923;
+		vrLoc = 0;
+	};
+	893F8F4D1107AACC00ADD3C5 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 65DB7FC7101E639C008EB221 /* CaseStatements.h */;
+		name = "CaseStatements.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 851;
+		vrLoc = 243;
+	};
+	893F8F4E1107AACC00ADD3C5 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 65D7C3B210224E8A00A483EE /* PointerHolder.h */;
+		name = "PointerHolder.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 364;
+		vrLoc = 0;
+	};
+	893F8F4F1107AACC00ADD3C5 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 65D7C3B310224E8A00A483EE /* PointerHolder.m */;
+		name = "PointerHolder.m: 15";
+		rLen = 0;
+		rLoc = 217;
+		rType = 0;
+		vrLen = 432;
+		vrLoc = 0;
+	};
+	893F8F501107AACC00ADD3C5 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 65D0E5CC101DF860007935A9 /* NSObject+ThreadSafe.h */;
+		name = "NSObject+ThreadSafe.h: 8";
+		rLen = 0;
+		rLoc = 133;
+		rType = 0;
+		vrLen = 645;
+		vrLoc = 0;
+	};
+	8964280710F018EA00298AD5 /* Idea Test */ = {
+		isa = PBXExecutable;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		breakpointsEnabled = 0;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		dataTipCustomDataFormattersEnabled = 1;
+		dataTipShowTypeColumn = 1;
+		dataTipSortType = 0;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = "Idea Test";
+		showTypeColumn = 0;
+		sourceDirectories = (
+		);
+	};
+	8964280D10F0190800298AD5 /* Source Control */ = {
+		isa = PBXSourceControlManager;
+		fallbackIsa = XCSourceControlManager;
+		isSCMEnabled = 0;
+		scmConfiguration = {
+			repositoryNamesForRoots = {
+				"" = "";
+			};
+		};
+	};
+	8964280E10F0190800298AD5 /* Code sense */ = {
+		isa = PBXCodeSenseManager;
+		indexTemplatePath = "";
+	};
+	8964281010F0193500298AD5 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 65A17084101BBE6000AF84B0 /* TestNumber.m */;
+		name = "TestNumber.m: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 414;
+		vrLoc = 0;
+	};
+	8964281110F0193500298AD5 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 65A17083101BBE6000AF84B0 /* TestNumber.h */;
+		name = "TestNumber.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 416;
+		vrLoc = 0;
+	};
+	8964281210F0193500298AD5 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 08FB7796FE84155DC02AAC07 /* Idea Test.m */;
+		name = "Idea Test.m: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 1102;
+		vrLoc = 0;
+	};
+	89AB80391108DE180008973C /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 65D0E5CD101DF8F9007935A9 /* NSObject+ThreadSafe.m */;
+		name = "NSObject+ThreadSafe.m: 9";
+		rLen = 28;
+		rLoc = 134;
+		rType = 0;
+		vrLen = 433;
+		vrLoc = 0;
+	};
+	89AB803A1108DE180008973C /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 32A70AAB03705E1F00C91783 /* Idea Test_Prefix.pch */;
+		name = "Idea Test_Prefix.pch: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 280;
+		vrLoc = 0;
+	};
+	89AB803B1108DE180008973C /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 32A70AAB03705E1F00C91783 /* Idea Test_Prefix.pch */;
+		name = "Idea Test_Prefix.pch: 9";
+		rLen = 118;
+		rLoc = 161;
+		rType = 0;
+		vrLen = 280;
+		vrLoc = 0;
+	};
+	8DD76F960486AA7600D96B5E /* Idea Test */ = {
+		activeExec = 0;
+		executables = (
+			8964280710F018EA00298AD5 /* Idea Test */,
+		);
+	};
+}

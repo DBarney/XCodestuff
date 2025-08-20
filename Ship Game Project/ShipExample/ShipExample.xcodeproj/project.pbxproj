@@ -1,0 +1,447 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 45;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1D3623260D0F684500981E51 /* ShipExampleAppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D3623250D0F684500981E51 /* ShipExampleAppDelegate.m */; };
+		1D60589B0D05DD56006BFB54 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		28AD733F0D9D9553002E5188 /* MainWindow.xib in Resources */ = {isa = PBXBuildFile; fileRef = 28AD733E0D9D9553002E5188 /* MainWindow.xib */; };
+		6505E767103488D200D84742 /* ObjectsLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = 6505E766103488D200D84742 /* ObjectsLayer.m */; };
+		6505E7BA10348CB400D84742 /* Planet2.png in Resources */ = {isa = PBXBuildFile; fileRef = 6505E7B910348CB400D84742 /* Planet2.png */; };
+		6505E8391034EC2900D84742 /* StarfieldTest.png in Resources */ = {isa = PBXBuildFile; fileRef = 6505E8381034EC2900D84742 /* StarfieldTest.png */; };
+		65126F78103D94720007FA0E /* ShipsInSystem.m in Sources */ = {isa = PBXBuildFile; fileRef = 65126F6B103D94720007FA0E /* ShipsInSystem.m */; };
+		65126F79103D94720007FA0E /* Comodity.m in Sources */ = {isa = PBXBuildFile; fileRef = 65126F6D103D94720007FA0E /* Comodity.m */; };
+		65126F7A103D94720007FA0E /* Planet.m in Sources */ = {isa = PBXBuildFile; fileRef = 65126F6F103D94720007FA0E /* Planet.m */; };
+		65126F7B103D94720007FA0E /* Government.m in Sources */ = {isa = PBXBuildFile; fileRef = 65126F71103D94720007FA0E /* Government.m */; };
+		65126F7D103D94720007FA0E /* Ship.m in Sources */ = {isa = PBXBuildFile; fileRef = 65126F75103D94720007FA0E /* Ship.m */; };
+		65126F7E103D94720007FA0E /* Universe.m in Sources */ = {isa = PBXBuildFile; fileRef = 65126F77103D94720007FA0E /* Universe.m */; };
+		652E12411037388C002ABB43 /* MapLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = 652E12401037388C002ABB43 /* MapLayer.m */; };
+		652E12B21037403F002ABB43 /* ShipLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = 652E12B11037403F002ABB43 /* ShipLayer.m */; };
+		652E130C10374D7E002ABB43 /* PlanetLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = 652E130B10374D7E002ABB43 /* PlanetLayer.m */; };
+		653183D5103E283000A0DAFD /* System.m in Sources */ = {isa = PBXBuildFile; fileRef = 653183D4103E283000A0DAFD /* System.m */; };
+		657DDFE810332D380034090F /* PlayableShipLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = 657DDFE710332D380034090F /* PlayableShipLayer.m */; };
+		657DE02310332EF50034090F /* SmallShipTrans.png in Resources */ = {isa = PBXBuildFile; fileRef = 657DE02210332EF50034090F /* SmallShipTrans.png */; };
+		657DE02610332F380034090F /* GraphicsScreen.m in Sources */ = {isa = PBXBuildFile; fileRef = 657DE02510332F380034090F /* GraphicsScreen.m */; };
+		657DE180103355430034090F /* GreenDonught.png in Resources */ = {isa = PBXBuildFile; fileRef = 657DE17E103355430034090F /* GreenDonught.png */; };
+		657DE181103355430034090F /* LightPurpleDonught.png in Resources */ = {isa = PBXBuildFile; fileRef = 657DE17F103355430034090F /* LightPurpleDonught.png */; };
+		657DE1E010335F3F0034090F /* ButtonLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = 657DE1DF10335F3F0034090F /* ButtonLayer.m */; };
+		65BDC51A103782C90070A8B5 /* UniverseMap.m in Sources */ = {isa = PBXBuildFile; fileRef = 65BDC519103782C90070A8B5 /* UniverseMap.m */; };
+		65BDC545103787B90070A8B5 /* Planet1.png in Resources */ = {isa = PBXBuildFile; fileRef = 65BDC544103787B90070A8B5 /* Planet1.png */; };
+		65D5450B1035AE4B00B4F09C /* ShipUIAccelerometerDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 65D5450A1035AE4B00B4F09C /* ShipUIAccelerometerDelegate.m */; };
+		65FA2AD41039B58C00D34637 /* SystemTest.xcdatamodel in Sources */ = {isa = PBXBuildFile; fileRef = 65FA2AD31039B58C00D34637 /* SystemTest.xcdatamodel */; };
+		65FA2B0A1039C12000D34637 /* CoreData.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 65FA2B091039C12000D34637 /* CoreData.framework */; };
+		65FA2C141039C28D00D34637 /* CoreFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 65FA2C131039C28D00D34637 /* CoreFoundation.framework */; };
+		65FA2C171039C29E00D34637 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 65FA2C151039C29E00D34637 /* QuartzCore.framework */; };
+		65FA2C181039C29E00D34637 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 65FA2C161039C29E00D34637 /* UIKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1D3623240D0F684500981E51 /* ShipExampleAppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ShipExampleAppDelegate.h; sourceTree = "<group>"; };
+		1D3623250D0F684500981E51 /* ShipExampleAppDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ShipExampleAppDelegate.m; sourceTree = "<group>"; };
+		1D6058910D05DD3D006BFB54 /* ShipExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShipExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		28AD733E0D9D9553002E5188 /* MainWindow.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MainWindow.xib; sourceTree = "<group>"; };
+		29B97316FDCFA39411CA2CEA /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		32CA4F630368D1EE00C91783 /* ShipExample_Prefix.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ShipExample_Prefix.pch; sourceTree = "<group>"; };
+		6505E765103488D200D84742 /* ObjectsLayer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ObjectsLayer.h; sourceTree = "<group>"; };
+		6505E766103488D200D84742 /* ObjectsLayer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ObjectsLayer.m; sourceTree = "<group>"; };
+		6505E7B910348CB400D84742 /* Planet2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = Planet2.png; path = images/Planet2.png; sourceTree = "<group>"; };
+		6505E8381034EC2900D84742 /* StarfieldTest.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = StarfieldTest.png; path = images/StarfieldTest.png; sourceTree = "<group>"; };
+		65126F6A103D94720007FA0E /* ShipsInSystem.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ShipsInSystem.h; sourceTree = "<group>"; };
+		65126F6B103D94720007FA0E /* ShipsInSystem.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ShipsInSystem.m; sourceTree = "<group>"; };
+		65126F6C103D94720007FA0E /* Comodity.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Comodity.h; sourceTree = "<group>"; };
+		65126F6D103D94720007FA0E /* Comodity.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Comodity.m; sourceTree = "<group>"; };
+		65126F6E103D94720007FA0E /* Planet.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Planet.h; sourceTree = "<group>"; };
+		65126F6F103D94720007FA0E /* Planet.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Planet.m; sourceTree = "<group>"; };
+		65126F70103D94720007FA0E /* Government.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Government.h; sourceTree = "<group>"; };
+		65126F71103D94720007FA0E /* Government.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Government.m; sourceTree = "<group>"; };
+		65126F74103D94720007FA0E /* Ship.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Ship.h; sourceTree = "<group>"; };
+		65126F75103D94720007FA0E /* Ship.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Ship.m; sourceTree = "<group>"; };
+		65126F76103D94720007FA0E /* Universe.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Universe.h; sourceTree = "<group>"; };
+		65126F77103D94720007FA0E /* Universe.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Universe.m; sourceTree = "<group>"; };
+		652E123F1037388C002ABB43 /* MapLayer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MapLayer.h; sourceTree = "<group>"; };
+		652E12401037388C002ABB43 /* MapLayer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MapLayer.m; sourceTree = "<group>"; };
+		652E12B01037403F002ABB43 /* ShipLayer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ShipLayer.h; sourceTree = "<group>"; };
+		652E12B11037403F002ABB43 /* ShipLayer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ShipLayer.m; sourceTree = "<group>"; };
+		652E130A10374D7E002ABB43 /* PlanetLayer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PlanetLayer.h; sourceTree = "<group>"; };
+		652E130B10374D7E002ABB43 /* PlanetLayer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PlanetLayer.m; sourceTree = "<group>"; };
+		653183D3103E283000A0DAFD /* System.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = System.h; sourceTree = "<group>"; };
+		653183D4103E283000A0DAFD /* System.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = System.m; sourceTree = "<group>"; };
+		657DDFE610332D380034090F /* PlayableShipLayer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PlayableShipLayer.h; sourceTree = "<group>"; };
+		657DDFE710332D380034090F /* PlayableShipLayer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PlayableShipLayer.m; sourceTree = "<group>"; };
+		657DE02210332EF50034090F /* SmallShipTrans.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = SmallShipTrans.png; path = images/SmallShipTrans.png; sourceTree = "<group>"; };
+		657DE02410332F380034090F /* GraphicsScreen.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GraphicsScreen.h; sourceTree = "<group>"; };
+		657DE02510332F380034090F /* GraphicsScreen.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GraphicsScreen.m; sourceTree = "<group>"; };
+		657DE17E103355430034090F /* GreenDonught.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = GreenDonught.png; path = images/GreenDonught.png; sourceTree = "<group>"; };
+		657DE17F103355430034090F /* LightPurpleDonught.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = LightPurpleDonught.png; path = images/LightPurpleDonught.png; sourceTree = "<group>"; };
+		657DE1DE10335F3F0034090F /* ButtonLayer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ButtonLayer.h; sourceTree = "<group>"; };
+		657DE1DF10335F3F0034090F /* ButtonLayer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ButtonLayer.m; sourceTree = "<group>"; };
+		65BDC518103782C90070A8B5 /* UniverseMap.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = UniverseMap.h; sourceTree = "<group>"; };
+		65BDC519103782C90070A8B5 /* UniverseMap.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = UniverseMap.m; sourceTree = "<group>"; };
+		65BDC544103787B90070A8B5 /* Planet1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = Planet1.png; path = images/Planet1.png; sourceTree = "<group>"; };
+		65D545091035AE4B00B4F09C /* ShipUIAccelerometerDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ShipUIAccelerometerDelegate.h; sourceTree = "<group>"; };
+		65D5450A1035AE4B00B4F09C /* ShipUIAccelerometerDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ShipUIAccelerometerDelegate.m; sourceTree = "<group>"; };
+		65FA2AD31039B58C00D34637 /* SystemTest.xcdatamodel */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.xcdatamodel; path = SystemTest.xcdatamodel; sourceTree = "<group>"; };
+		65FA2B091039C12000D34637 /* CoreData.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreData.framework; path = System/Library/Frameworks/CoreData.framework; sourceTree = SDKROOT; };
+		65FA2C131039C28D00D34637 /* CoreFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreFoundation.framework; path = System/Library/Frameworks/CoreFoundation.framework; sourceTree = SDKROOT; };
+		65FA2C151039C29E00D34637 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		65FA2C161039C29E00D34637 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		8D1107310486CEB800E47090 /* ShipExample-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "ShipExample-Info.plist"; plistStructureDefinitionIdentifier = "com.apple.xcode.plist.structure-definition.iphone.info-plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1D60588F0D05DD3D006BFB54 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				65FA2B0A1039C12000D34637 /* CoreData.framework in Frameworks */,
+				65FA2C141039C28D00D34637 /* CoreFoundation.framework in Frameworks */,
+				65FA2C171039C29E00D34637 /* QuartzCore.framework in Frameworks */,
+				65FA2C181039C29E00D34637 /* UIKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				1D3623240D0F684500981E51 /* ShipExampleAppDelegate.h */,
+				1D3623250D0F684500981E51 /* ShipExampleAppDelegate.m */,
+				657DE02410332F380034090F /* GraphicsScreen.h */,
+				657DE02510332F380034090F /* GraphicsScreen.m */,
+				65D545071035AE1B00B4F09C /* Accelerometer Delegate */,
+				652E130710374D14002ABB43 /* Models */,
+				65BDC46210376F8F0070A8B5 /* UniverseMap */,
+				652E130810374D42002ABB43 /* LayerClasses */,
+			);
+			path = Classes;
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1D6058910D05DD3D006BFB54 /* ShipExample.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		29B97314FDCFA39411CA2CEA /* CustomTemplate */ = {
+			isa = PBXGroup;
+			children = (
+				657DE02110332EE30034090F /* Images */,
+				080E96DDFE201D6D7F000001 /* Classes */,
+				29B97315FDCFA39411CA2CEA /* Other Sources */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+				29B97323FDCFA39411CA2CEA /* Frameworks */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+			);
+			name = CustomTemplate;
+			sourceTree = "<group>";
+		};
+		29B97315FDCFA39411CA2CEA /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				32CA4F630368D1EE00C91783 /* ShipExample_Prefix.pch */,
+				29B97316FDCFA39411CA2CEA /* main.m */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				28AD733E0D9D9553002E5188 /* MainWindow.xib */,
+				8D1107310486CEB800E47090 /* ShipExample-Info.plist */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				65FA2B091039C12000D34637 /* CoreData.framework */,
+				65FA2C151039C29E00D34637 /* QuartzCore.framework */,
+				65FA2C161039C29E00D34637 /* UIKit.framework */,
+				65FA2C131039C28D00D34637 /* CoreFoundation.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6505E685103469AD00D84742 /* Buttons */ = {
+			isa = PBXGroup;
+			children = (
+				657DE1DE10335F3F0034090F /* ButtonLayer.h */,
+				657DE1DF10335F3F0034090F /* ButtonLayer.m */,
+			);
+			name = Buttons;
+			sourceTree = "<group>";
+		};
+		652E12A610373FE8002ABB43 /* Ship */ = {
+			isa = PBXGroup;
+			children = (
+				652E12B01037403F002ABB43 /* ShipLayer.h */,
+				652E12B11037403F002ABB43 /* ShipLayer.m */,
+				652E130910374D58002ABB43 /* PlayerShip */,
+			);
+			name = Ship;
+			sourceTree = "<group>";
+		};
+		652E12A810373FED002ABB43 /* Object */ = {
+			isa = PBXGroup;
+			children = (
+				652E130A10374D7E002ABB43 /* PlanetLayer.h */,
+				652E130B10374D7E002ABB43 /* PlanetLayer.m */,
+			);
+			name = Object;
+			sourceTree = "<group>";
+		};
+		652E130710374D14002ABB43 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				65FA2AD21039B57300D34637 /* Backing I */,
+			);
+			name = Models;
+			sourceTree = "<group>";
+		};
+		652E130810374D42002ABB43 /* LayerClasses */ = {
+			isa = PBXGroup;
+			children = (
+				6505E765103488D200D84742 /* ObjectsLayer.h */,
+				6505E766103488D200D84742 /* ObjectsLayer.m */,
+				652E123F1037388C002ABB43 /* MapLayer.h */,
+				652E12401037388C002ABB43 /* MapLayer.m */,
+				652E12A810373FED002ABB43 /* Object */,
+				652E12A610373FE8002ABB43 /* Ship */,
+			);
+			name = LayerClasses;
+			sourceTree = "<group>";
+		};
+		652E130910374D58002ABB43 /* PlayerShip */ = {
+			isa = PBXGroup;
+			children = (
+				657DDFE610332D380034090F /* PlayableShipLayer.h */,
+				657DDFE710332D380034090F /* PlayableShipLayer.m */,
+				6505E685103469AD00D84742 /* Buttons */,
+			);
+			name = PlayerShip;
+			sourceTree = "<group>";
+		};
+		657DE02110332EE30034090F /* Images */ = {
+			isa = PBXGroup;
+			children = (
+				65BDC544103787B90070A8B5 /* Planet1.png */,
+				6505E8381034EC2900D84742 /* StarfieldTest.png */,
+				6505E7B910348CB400D84742 /* Planet2.png */,
+				657DE17E103355430034090F /* GreenDonught.png */,
+				657DE17F103355430034090F /* LightPurpleDonught.png */,
+				657DE02210332EF50034090F /* SmallShipTrans.png */,
+			);
+			name = Images;
+			sourceTree = "<group>";
+		};
+		65BDC46210376F8F0070A8B5 /* UniverseMap */ = {
+			isa = PBXGroup;
+			children = (
+				65BDC518103782C90070A8B5 /* UniverseMap.h */,
+				65BDC519103782C90070A8B5 /* UniverseMap.m */,
+			);
+			name = UniverseMap;
+			sourceTree = "<group>";
+		};
+		65D545071035AE1B00B4F09C /* Accelerometer Delegate */ = {
+			isa = PBXGroup;
+			children = (
+				65D545091035AE4B00B4F09C /* ShipUIAccelerometerDelegate.h */,
+				65D5450A1035AE4B00B4F09C /* ShipUIAccelerometerDelegate.m */,
+			);
+			name = "Accelerometer Delegate";
+			sourceTree = "<group>";
+		};
+		65FA2AD21039B57300D34637 /* Backing I */ = {
+			isa = PBXGroup;
+			children = (
+				65FA2AD31039B58C00D34637 /* SystemTest.xcdatamodel */,
+				653183D3103E283000A0DAFD /* System.h */,
+				653183D4103E283000A0DAFD /* System.m */,
+				65126F6A103D94720007FA0E /* ShipsInSystem.h */,
+				65126F6B103D94720007FA0E /* ShipsInSystem.m */,
+				65126F6C103D94720007FA0E /* Comodity.h */,
+				65126F6D103D94720007FA0E /* Comodity.m */,
+				65126F6E103D94720007FA0E /* Planet.h */,
+				65126F6F103D94720007FA0E /* Planet.m */,
+				65126F70103D94720007FA0E /* Government.h */,
+				65126F71103D94720007FA0E /* Government.m */,
+				65126F74103D94720007FA0E /* Ship.h */,
+				65126F75103D94720007FA0E /* Ship.m */,
+				65126F76103D94720007FA0E /* Universe.h */,
+				65126F77103D94720007FA0E /* Universe.m */,
+			);
+			name = "Backing I";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1D6058900D05DD3D006BFB54 /* ShipExample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D6058960D05DD3E006BFB54 /* Build configuration list for PBXNativeTarget "ShipExample" */;
+			buildPhases = (
+				1D60588D0D05DD3D006BFB54 /* Resources */,
+				1D60588E0D05DD3D006BFB54 /* Sources */,
+				1D60588F0D05DD3D006BFB54 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ShipExample;
+			productName = ShipExample;
+			productReference = 1D6058910D05DD3D006BFB54 /* ShipExample.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = C01FCF4E08A954540054247B /* Build configuration list for PBXProject "ShipExample" */;
+			compatibilityVersion = "Xcode 3.1";
+			hasScannedForEncodings = 1;
+			mainGroup = 29B97314FDCFA39411CA2CEA /* CustomTemplate */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1D6058900D05DD3D006BFB54 /* ShipExample */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1D60588D0D05DD3D006BFB54 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				28AD733F0D9D9553002E5188 /* MainWindow.xib in Resources */,
+				657DE02310332EF50034090F /* SmallShipTrans.png in Resources */,
+				657DE180103355430034090F /* GreenDonught.png in Resources */,
+				657DE181103355430034090F /* LightPurpleDonught.png in Resources */,
+				6505E7BA10348CB400D84742 /* Planet2.png in Resources */,
+				6505E8391034EC2900D84742 /* StarfieldTest.png in Resources */,
+				65BDC545103787B90070A8B5 /* Planet1.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1D60588E0D05DD3D006BFB54 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D60589B0D05DD56006BFB54 /* main.m in Sources */,
+				1D3623260D0F684500981E51 /* ShipExampleAppDelegate.m in Sources */,
+				657DDFE810332D380034090F /* PlayableShipLayer.m in Sources */,
+				657DE02610332F380034090F /* GraphicsScreen.m in Sources */,
+				657DE1E010335F3F0034090F /* ButtonLayer.m in Sources */,
+				6505E767103488D200D84742 /* ObjectsLayer.m in Sources */,
+				65D5450B1035AE4B00B4F09C /* ShipUIAccelerometerDelegate.m in Sources */,
+				652E12411037388C002ABB43 /* MapLayer.m in Sources */,
+				652E12B21037403F002ABB43 /* ShipLayer.m in Sources */,
+				652E130C10374D7E002ABB43 /* PlanetLayer.m in Sources */,
+				65BDC51A103782C90070A8B5 /* UniverseMap.m in Sources */,
+				65FA2AD41039B58C00D34637 /* SystemTest.xcdatamodel in Sources */,
+				65126F78103D94720007FA0E /* ShipsInSystem.m in Sources */,
+				65126F79103D94720007FA0E /* Comodity.m in Sources */,
+				65126F7A103D94720007FA0E /* Planet.m in Sources */,
+				65126F7B103D94720007FA0E /* Government.m in Sources */,
+				65126F7D103D94720007FA0E /* Ship.m in Sources */,
+				65126F7E103D94720007FA0E /* Universe.m in Sources */,
+				653183D5103E283000A0DAFD /* System.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1D6058940D05DD3E006BFB54 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = NO;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = ShipExample_Prefix.pch;
+				INFOPLIST_FILE = "ShipExample-Info.plist";
+				PRODUCT_NAME = ShipExample;
+			};
+			name = Debug;
+		};
+		1D6058950D05DD3E006BFB54 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = YES;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = ShipExample_Prefix.pch;
+				INFOPLIST_FILE = "ShipExample-Info.plist";
+				PRODUCT_NAME = ShipExample;
+			};
+			name = Release;
+		};
+		C01FCF4F08A954540054247B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				GCC_C_LANGUAGE_STANDARD = c99;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				PREBINDING = NO;
+				SDKROOT = iphoneos3.1;
+			};
+			name = Debug;
+		};
+		C01FCF5008A954540054247B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				GCC_C_LANGUAGE_STANDARD = c99;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				PREBINDING = NO;
+				SDKROOT = iphoneos3.1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1D6058960D05DD3E006BFB54 /* Build configuration list for PBXNativeTarget "ShipExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D6058940D05DD3E006BFB54 /* Debug */,
+				1D6058950D05DD3E006BFB54 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C01FCF4E08A954540054247B /* Build configuration list for PBXProject "ShipExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C01FCF4F08A954540054247B /* Debug */,
+				C01FCF5008A954540054247B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}

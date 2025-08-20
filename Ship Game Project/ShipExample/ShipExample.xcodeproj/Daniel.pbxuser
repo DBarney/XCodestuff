@@ -1,0 +1,574 @@
+// !$*UTF8*$!
+{
+	1D3623240D0F684500981E51 /* ShipExampleAppDelegate.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 468}}";
+			sepNavSelRange = "{255, 0}";
+			sepNavVisRange = "{0, 323}";
+		};
+	};
+	1D3623250D0F684500981E51 /* ShipExampleAppDelegate.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 504}}";
+			sepNavSelRange = "{484, 0}";
+			sepNavVisRange = "{0, 725}";
+		};
+	};
+	1D6058900D05DD3D006BFB54 /* ShipExample */ = {
+		activeExec = 0;
+		executables = (
+			657DDFDB10332D020034090F /* ShipExample */,
+		);
+	};
+	29B97313FDCFA39411CA2CEA /* Project object */ = {
+		activeBuildConfigurationName = Debug;
+		activeExecutable = 657DDFDB10332D020034090F /* ShipExample */;
+		activeSDKPreference = iphoneos3.1;
+		activeTarget = 1D6058900D05DD3D006BFB54 /* ShipExample */;
+		addToTargets = (
+			1D6058900D05DD3D006BFB54 /* ShipExample */,
+		);
+		codeSenseManager = 657DDFE510332D220034090F /* Code sense */;
+		executables = (
+			657DDFDB10332D020034090F /* ShipExample */,
+		);
+		perUserDictionary = {
+			PBXConfiguration.PBXFileTableDataSource3.PBXFileTableDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					833,
+					20,
+					48,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXPerProjectTemplateStateSaveDate = 281672669;
+			PBXWorkspaceStateSaveDate = 281672669;
+		};
+		perUserProjectItems = {
+			6505E8821034FCFD00D84742 /* PBXBookmark */ = 6505E8821034FCFD00D84742 /* PBXBookmark */;
+			652E131710374F08002ABB43 /* PBXTextBookmark */ = 652E131710374F08002ABB43 /* PBXTextBookmark */;
+			652E131910374F08002ABB43 /* PBXTextBookmark */ = 652E131910374F08002ABB43 /* PBXTextBookmark */;
+			652E131A10374F08002ABB43 /* PBXTextBookmark */ = 652E131A10374F08002ABB43 /* PBXTextBookmark */;
+			652E131E10374F08002ABB43 /* PBXTextBookmark */ = 652E131E10374F08002ABB43 /* PBXTextBookmark */;
+			65318465103E322A00A0DAFD /* PBXTextBookmark */ = 65318465103E322A00A0DAFD /* PBXTextBookmark */;
+			65318466103E322A00A0DAFD /* PBXTextBookmark */ = 65318466103E322A00A0DAFD /* PBXTextBookmark */;
+			65318467103E322A00A0DAFD /* XDModelBookmark */ = 65318467103E322A00A0DAFD /* XDModelBookmark */;
+			657DE190103356130034090F /* PBXBookmark */ = 657DE190103356130034090F /* PBXBookmark */;
+			65A9CB8410C9FBE3009F8748 /* PBXTextBookmark */ = 65A9CB8410C9FBE3009F8748 /* PBXTextBookmark */;
+			65BDC49110377C390070A8B5 /* PBXTextBookmark */ = 65BDC49110377C390070A8B5 /* PBXTextBookmark */;
+			65BDC5351037872C0070A8B5 /* PBXTextBookmark */ = 65BDC5351037872C0070A8B5 /* PBXTextBookmark */;
+			65BDC5391037872C0070A8B5 /* PBXTextBookmark */ = 65BDC5391037872C0070A8B5 /* PBXTextBookmark */;
+			65E4D61910C9D8EF00B203CE /* PBXTextBookmark */ = 65E4D61910C9D8EF00B203CE /* PBXTextBookmark */;
+		};
+		sourceControlManager = 657DDFE410332D220034090F /* Source Control */;
+		userBuildSettings = {
+		};
+	};
+	29B97316FDCFA39411CA2CEA /* main.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 456}}";
+			sepNavSelRange = "{388, 0}";
+			sepNavVisRange = "{0, 388}";
+		};
+	};
+	32CA4F630368D1EE00C91783 /* ShipExample_Prefix.pch */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 467}}";
+			sepNavSelRange = "{221, 0}";
+			sepNavVisRange = "{0, 330}";
+		};
+	};
+	6505E765103488D200D84742 /* ObjectsLayer.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 444}}";
+			sepNavSelRange = "{159, 34}";
+			sepNavVisRange = "{0, 477}";
+		};
+	};
+	6505E766103488D200D84742 /* ObjectsLayer.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1098, 1272}}";
+			sepNavSelRange = "{1918, 0}";
+			sepNavVisRange = "{1562, 719}";
+		};
+	};
+	6505E8381034EC2900D84742 /* StarfieldTest.png */ = {
+		uiCtxt = {
+			sepNavWindowFrame = "{{15, -1}, {1281, 774}}";
+		};
+	};
+	6505E8821034FCFD00D84742 /* PBXBookmark */ = {
+		isa = PBXBookmark;
+		fRef = 6505E8381034EC2900D84742 /* StarfieldTest.png */;
+	};
+	65126F6A103D94720007FA0E /* ShipsInSystem.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 467}}";
+			sepNavSelRange = "{157, 0}";
+			sepNavVisRange = "{0, 333}";
+		};
+	};
+	65126F71103D94720007FA0E /* Government.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 467}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 273}";
+		};
+	};
+	652E123F1037388C002ABB43 /* MapLayer.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 467}}";
+			sepNavSelRange = "{189, 0}";
+			sepNavVisRange = "{0, 299}";
+		};
+	};
+	652E12401037388C002ABB43 /* MapLayer.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 516}}";
+			sepNavSelRange = "{511, 0}";
+			sepNavVisRange = "{0, 694}";
+		};
+	};
+	652E12B01037403F002ABB43 /* ShipLayer.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {439, 336}}";
+			sepNavSelRange = "{217, 0}";
+			sepNavVisRange = "{122, 174}";
+		};
+	};
+	652E12B11037403F002ABB43 /* ShipLayer.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 444}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 179}";
+		};
+	};
+	652E130A10374D7E002ABB43 /* PlanetLayer.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 444}}";
+			sepNavSelRange = "{256, 13}";
+			sepNavVisRange = "{0, 277}";
+		};
+	};
+	652E130B10374D7E002ABB43 /* PlanetLayer.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 448}}";
+			sepNavSelRange = "{243, 0}";
+			sepNavVisRange = "{0, 419}";
+		};
+	};
+	652E131710374F08002ABB43 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 657DDFE610332D380034090F /* PlayableShipLayer.h */;
+		name = "PlayableShipLayer.h: 22";
+		rLen = 0;
+		rLoc = 359;
+		rType = 0;
+		vrLen = 598;
+		vrLoc = 72;
+	};
+	652E131910374F08002ABB43 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 65D545091035AE4B00B4F09C /* ShipUIAccelerometerDelegate.h */;
+		name = "ShipUIAccelerometerDelegate.h: 13";
+		rLen = 13;
+		rLoc = 221;
+		rType = 0;
+		vrLen = 537;
+		vrLoc = 0;
+	};
+	652E131A10374F08002ABB43 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 65D5450A1035AE4B00B4F09C /* ShipUIAccelerometerDelegate.m */;
+		name = "ShipUIAccelerometerDelegate.m: 39";
+		rLen = 0;
+		rLoc = 850;
+		rType = 0;
+		vrLen = 815;
+		vrLoc = 896;
+	};
+	652E131E10374F08002ABB43 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 652E12B01037403F002ABB43 /* ShipLayer.h */;
+		name = "ShipLayer.h: 9";
+		rLen = 34;
+		rLoc = 156;
+		rType = 0;
+		vrLen = 302;
+		vrLoc = 0;
+	};
+	653183D3103E283000A0DAFD /* System.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 700}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 865}";
+		};
+	};
+	65318465103E322A00A0DAFD /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 65BDC518103782C90070A8B5 /* UniverseMap.h */;
+		name = "UniverseMap.h: 16";
+		rLen = 0;
+		rLoc = 248;
+		rType = 0;
+		vrLen = 257;
+		vrLoc = 0;
+	};
+	65318466103E322A00A0DAFD /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 65126F71103D94720007FA0E /* Government.m */;
+		name = "Government.m: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 273;
+		vrLoc = 0;
+	};
+	65318467103E322A00A0DAFD /* XDModelBookmark */ = {
+		isa = XDModelBookmark;
+		fRef = 65FA2AD31039B58C00D34637 /* SystemTest.xcdatamodel */;
+		fallbackIsa = PBXBookmark;
+	};
+	657DDFDB10332D020034090F /* ShipExample */ = {
+		isa = PBXExecutable;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		breakpointsEnabled = 0;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		dataTipCustomDataFormattersEnabled = 1;
+		dataTipShowTypeColumn = 1;
+		dataTipSortType = 0;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		dylibVariantSuffix = "";
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = ShipExample;
+		savedGlobals = {
+		};
+		showTypeColumn = 0;
+		sourceDirectories = (
+		);
+		variableFormatDictionary = {
+		};
+	};
+	657DDFE410332D220034090F /* Source Control */ = {
+		isa = PBXSourceControlManager;
+		fallbackIsa = XCSourceControlManager;
+		isSCMEnabled = 0;
+		scmConfiguration = {
+			repositoryNamesForRoots = {
+				"" = "";
+			};
+		};
+	};
+	657DDFE510332D220034090F /* Code sense */ = {
+		isa = PBXCodeSenseManager;
+		indexTemplatePath = "";
+	};
+	657DDFE610332D380034090F /* PlayableShipLayer.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 588}}";
+			sepNavSelRange = "{359, 0}";
+			sepNavVisRange = "{72, 598}";
+		};
+	};
+	657DDFE710332D380034090F /* PlayableShipLayer.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 1708}}";
+			sepNavSelRange = "{3268, 0}";
+			sepNavVisRange = "{2021, 1265}";
+		};
+	};
+	657DE02410332F380034090F /* GraphicsScreen.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 444}}";
+			sepNavSelRange = "{244, 0}";
+			sepNavVisRange = "{0, 253}";
+		};
+	};
+	657DE02510332F380034090F /* GraphicsScreen.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 1316}}";
+			sepNavSelRange = "{1740, 0}";
+			sepNavVisRange = "{753, 1181}";
+		};
+	};
+	657DE190103356130034090F /* PBXBookmark */ = {
+		isa = PBXBookmark;
+		fRef = 657DE17E103355430034090F /* GreenDonught.png */;
+	};
+	657DE1DE10335F3F0034090F /* ButtonLayer.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 672}}";
+			sepNavSelRange = "{643, 0}";
+			sepNavVisRange = "{3, 592}";
+		};
+	};
+	657DE1DF10335F3F0034090F /* ButtonLayer.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 1624}}";
+			sepNavSelRange = "{2687, 0}";
+			sepNavVisRange = "{2213, 1182}";
+		};
+	};
+	65A9CB8410C9FBE3009F8748 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 29B97316FDCFA39411CA2CEA /* main.m */;
+		name = "main.m: 19";
+		rLen = 0;
+		rLoc = 388;
+		rType = 0;
+		vrLen = 388;
+		vrLoc = 0;
+	};
+	65BDC49110377C390070A8B5 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 652E123F1037388C002ABB43 /* MapLayer.h */;
+		name = "MapLayer.h: 10";
+		rLen = 0;
+		rLoc = 189;
+		rType = 0;
+		vrLen = 299;
+		vrLoc = 0;
+	};
+	65BDC518103782C90070A8B5 /* UniverseMap.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 467}}";
+			sepNavSelRange = "{248, 0}";
+			sepNavVisRange = "{0, 257}";
+		};
+	};
+	65BDC519103782C90070A8B5 /* UniverseMap.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 560}}";
+			sepNavSelRange = "{616, 0}";
+			sepNavVisRange = "{21, 679}";
+		};
+	};
+	65BDC5351037872C0070A8B5 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 652E12B11037403F002ABB43 /* ShipLayer.m */;
+		name = "ShipLayer.m: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 179;
+		vrLoc = 0;
+	};
+	65BDC5391037872C0070A8B5 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 652E12401037388C002ABB43 /* MapLayer.m */;
+		name = "MapLayer.m: 25";
+		rLen = 0;
+		rLoc = 511;
+		rType = 0;
+		vrLen = 819;
+		vrLoc = 0;
+	};
+	65D545091035AE4B00B4F09C /* ShipUIAccelerometerDelegate.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 476}}";
+			sepNavSelRange = "{221, 13}";
+			sepNavVisRange = "{0, 537}";
+		};
+	};
+	65D5450A1035AE4B00B4F09C /* ShipUIAccelerometerDelegate.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 1022}}";
+			sepNavSelRange = "{850, 0}";
+			sepNavVisRange = "{896, 815}";
+		};
+	};
+	65E4D61910C9D8EF00B203CE /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 29B97316FDCFA39411CA2CEA /* main.m */;
+		name = "main.m: 19";
+		rLen = 0;
+		rLoc = 388;
+		rType = 0;
+		vrLen = 388;
+		vrLoc = 0;
+	};
+	65FA2AD31039B58C00D34637 /* SystemTest.xcdatamodel */ = {
+		uiCtxt = {
+			"Xdesign Model Editor Bookmark Key" = {
+				UIContextForDetailArea = {
+					_indexOfSelectedPane = 0;
+					_indexOfSelectedView = 0;
+				};
+				UIContextForEntityArea = {
+					_indexOfSelectedView = 0;
+					chosenTableColumnns = (
+						"ET Entity",
+						"ET Abstract",
+						"ET Class",
+					);
+					chosenTableColumnns_sortDirections = (
+						YES,
+					);
+					chosenTableColumnns_sortKeys = (
+						name,
+					);
+					chosenTableColumnns_sortSelectors = (
+						"_xdcaseInsensitiveNumericCompare:",
+					);
+					chosenTableWidths = (
+						103.000000,
+						22.000000,
+						80.080078,
+					);
+				};
+				UIContextForLayoutManager = {
+					detailSplitGeometry = {
+						_collapsingFrameDimension = 0;
+						_indexOfCollapsedView = 0;
+						_percentageOfCollapsedView = 0;
+						isCollapsed = yes;
+						sizes = (
+							"{{0, 0}, {698, 220}}",
+							"{{703, 0}, {367, 220}}",
+						);
+					};
+					diagramSplitGeometry = {
+						_collapsingFrameDimension = 0;
+						_indexOfCollapsedView = 0;
+						_percentageOfCollapsedView = 0;
+						isCollapsed = yes;
+						sizes = (
+							"{{0, 0}, {1070, 220}}",
+							"{{0, 225}, {1070, 257}}",
+						);
+					};
+					tableSplitGeometry = {
+						_collapsingFrameDimension = 0;
+						_indexOfCollapsedView = 0;
+						_percentageOfCollapsedView = 0;
+						isCollapsed = yes;
+						sizes = (
+							"{{0, 0}, {230, 220}}",
+							"{{235, 0}, {463, 220}}",
+						);
+					};
+				};
+				UIContextForPropertyArea = {
+					_indexOfSelectedView = 0;
+					chosenTableColumnnFRTs = (
+						"FT Fetch Request",
+						"FT Predicate",
+					);
+					chosenTableColumnnFRTs_sortDirections = (
+						YES,
+					);
+					chosenTableColumnnFRTs_sortKeys = (
+						name,
+					);
+					chosenTableColumnnFRTs_sortSelectors = (
+						"_xdcaseInsensitiveNumericCompare:",
+					);
+					chosenTableColumnnsAT = (
+						"AT Attribute",
+						"AT Type",
+					);
+					chosenTableColumnnsAT_sortDirections = (
+						YES,
+					);
+					chosenTableColumnnsAT_sortKeys = (
+						name,
+					);
+					chosenTableColumnnsAT_sortSelectors = (
+						"_xdcaseInsensitiveNumericCompare:",
+					);
+					chosenTableColumnnsFPT = (
+						"FP FetchedProperty",
+						"FP Destination",
+						"FP Predicate",
+					);
+					chosenTableColumnnsFPT_sortDirections = (
+						YES,
+					);
+					chosenTableColumnnsFPT_sortKeys = (
+						name,
+					);
+					chosenTableColumnnsFPT_sortSelectors = (
+						"_xdcaseInsensitiveNumericCompare:",
+					);
+					chosenTableColumnnsPT = (
+						"PT Property",
+						"PT Kind",
+						"PT SharedKeyOne",
+					);
+					chosenTableColumnnsPT_sortDirections = (
+						YES,
+					);
+					chosenTableColumnnsPT_sortKeys = (
+						name,
+					);
+					chosenTableColumnnsPT_sortSelectors = (
+						"_xdcaseInsensitiveNumericCompare:",
+					);
+					chosenTableColumnnsRT = (
+						"RT Relationship",
+						"RT Destination",
+					);
+					chosenTableColumnnsRT_sortDirections = (
+						YES,
+					);
+					chosenTableColumnnsRT_sortKeys = (
+						name,
+					);
+					chosenTableColumnnsRT_sortSelectors = (
+						"_xdcaseInsensitiveNumericCompare:",
+					);
+					chosenTableWidthsAT = (
+						128.000000,
+						64.000000,
+					);
+					chosenTableWidthsFPT = (
+						128.000000,
+						64.000000,
+						144.764160,
+					);
+					chosenTableWidthsFRT = (
+						128.000000,
+						311.764160,
+					);
+					chosenTableWidthsPT = (
+						128.000000,
+						108.110840,
+						200.570801,
+					);
+					chosenTableWidthsRT = (
+						128.000000,
+						64.000000,
+					);
+				};
+				"xdesign model browser state key - shown/hidden" = 1;
+				"xdesign model diagram view visible rect key" = "{{-204, 0}, {1055, 242}}";
+			};
+		};
+	};
+}

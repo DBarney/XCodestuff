@@ -1,0 +1,16 @@
+//
+// Prefix header for all source files of the 'Idea Test' target in the 'Idea Test' project.
+//
+
+#ifdef __OBJC__
+    #import <Foundation/Foundation.h>
+#endif
+
+//#define DEBUG
+#define NEEDMESSAGE NSLog
+
+#ifdef DEBUG
+#define MESSAGE NSLog
+#else
+#define MESSAGE //doNothing
+#endif

@@ -1,0 +1,364 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 45;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1D3623260D0F684500981E51 /* DefenceAppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D3623250D0F684500981E51 /* DefenceAppDelegate.m */; };
+		1D60589B0D05DD56006BFB54 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
+		1D60589F0D05DD5A006BFB54 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1D30AB110D05D00D00671497 /* Foundation.framework */; };
+		1DF5F4E00D08C38300B7A737 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1DF5F4DF0D08C38300B7A737 /* UIKit.framework */; };
+		288765FD0DF74451002DB57D /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 288765FC0DF74451002DB57D /* CoreGraphics.framework */; };
+		28AD733F0D9D9553002E5188 /* MainWindow.xib in Resources */ = {isa = PBXBuildFile; fileRef = 28AD733E0D9D9553002E5188 /* MainWindow.xib */; };
+		650D466D0ED61EBD00DC620E /* RotatingPlayer.m in Sources */ = {isa = PBXBuildFile; fileRef = 650D466C0ED61EBD00DC620E /* RotatingPlayer.m */; };
+		6591BF630ECDD2A30043AE14 /* EnemyRandomDirection.m in Sources */ = {isa = PBXBuildFile; fileRef = 6591BF620ECDD2A30043AE14 /* EnemyRandomDirection.m */; };
+		6592726D0ED6703B00E4085F /* LightPurpleDonught.png in Resources */ = {isa = PBXBuildFile; fileRef = 659272670ED6703B00E4085F /* LightPurpleDonught.png */; };
+		6592726E0ED6703B00E4085F /* NeonPurpleDonught.png in Resources */ = {isa = PBXBuildFile; fileRef = 659272680ED6703B00E4085F /* NeonPurpleDonught.png */; };
+		6592726F0ED6703B00E4085F /* OrangeDonught.png in Resources */ = {isa = PBXBuildFile; fileRef = 659272690ED6703B00E4085F /* OrangeDonught.png */; };
+		659272700ED6703B00E4085F /* RedDonught.png in Resources */ = {isa = PBXBuildFile; fileRef = 6592726A0ED6703B00E4085F /* RedDonught.png */; };
+		659272710ED6703B00E4085F /* TealDonught.png in Resources */ = {isa = PBXBuildFile; fileRef = 6592726B0ED6703B00E4085F /* TealDonught.png */; };
+		659272720ED6703B00E4085F /* YellowDonught.png in Resources */ = {isa = PBXBuildFile; fileRef = 6592726C0ED6703B00E4085F /* YellowDonught.png */; };
+		6592F0870EC8E84C0027F1E0 /* dist.plist in Resources */ = {isa = PBXBuildFile; fileRef = 6592F0860EC8E84C0027F1E0 /* dist.plist */; };
+		659B66EA0ECCA7B800316C76 /* EnemySpawner.m in Sources */ = {isa = PBXBuildFile; fileRef = 659B66E90ECCA7B800316C76 /* EnemySpawner.m */; };
+		659B66EC0ECCAFFC00316C76 /* GreenDonught.png in Resources */ = {isa = PBXBuildFile; fileRef = 659B66EB0ECCAFFC00316C76 /* GreenDonught.png */; };
+		659B67200ECCB29900316C76 /* EnemyOnPath.m in Sources */ = {isa = PBXBuildFile; fileRef = 659B671F0ECCB29900316C76 /* EnemyOnPath.m */; };
+		659CF3090ECCBCE30079EDEA /* PathOfEnemies.m in Sources */ = {isa = PBXBuildFile; fileRef = 659CF3080ECCBCE30079EDEA /* PathOfEnemies.m */; };
+		659CF30D0ECCC5B00079EDEA /* MyPoint.m in Sources */ = {isa = PBXBuildFile; fileRef = 659CF30C0ECCC5B00079EDEA /* MyPoint.m */; };
+		659E749E0ECC8601005ED874 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 659E749D0ECC8601005ED874 /* QuartzCore.framework */; };
+		659E74A30ECC861C005ED874 /* CoreFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 659E74A20ECC861C005ED874 /* CoreFoundation.framework */; };
+		65B808190ECF9D1E00F2D235 /* GameScreen.m in Sources */ = {isa = PBXBuildFile; fileRef = 65B808180ECF9D1E00F2D235 /* GameScreen.m */; };
+		65B809000ECFAEAA00F2D235 /* BlueDonught.png in Resources */ = {isa = PBXBuildFile; fileRef = 65B808FF0ECFAEAA00F2D235 /* BlueDonught.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1D30AB110D05D00D00671497 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		1D3623240D0F684500981E51 /* DefenceAppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DefenceAppDelegate.h; sourceTree = "<group>"; };
+		1D3623250D0F684500981E51 /* DefenceAppDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DefenceAppDelegate.m; sourceTree = "<group>"; };
+		1D6058910D05DD3D006BFB54 /* Radi-os.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Radi-os.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1DF5F4DF0D08C38300B7A737 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		288765FC0DF74451002DB57D /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		28AD733E0D9D9553002E5188 /* MainWindow.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MainWindow.xib; sourceTree = "<group>"; };
+		29B97316FDCFA39411CA2CEA /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		32CA4F630368D1EE00C91783 /* Defence_Prefix.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Defence_Prefix.pch; sourceTree = "<group>"; };
+		650D466B0ED61EBD00DC620E /* RotatingPlayer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RotatingPlayer.h; sourceTree = "<group>"; };
+		650D466C0ED61EBD00DC620E /* RotatingPlayer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RotatingPlayer.m; sourceTree = "<group>"; };
+		6591BF610ECDD2A30043AE14 /* EnemyRandomDirection.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EnemyRandomDirection.h; sourceTree = "<group>"; };
+		6591BF620ECDD2A30043AE14 /* EnemyRandomDirection.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EnemyRandomDirection.m; sourceTree = "<group>"; };
+		659272670ED6703B00E4085F /* LightPurpleDonught.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = LightPurpleDonught.png; sourceTree = "<group>"; };
+		659272680ED6703B00E4085F /* NeonPurpleDonught.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = NeonPurpleDonught.png; sourceTree = "<group>"; };
+		659272690ED6703B00E4085F /* OrangeDonught.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = OrangeDonught.png; sourceTree = "<group>"; };
+		6592726A0ED6703B00E4085F /* RedDonught.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = RedDonught.png; sourceTree = "<group>"; };
+		6592726B0ED6703B00E4085F /* TealDonught.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = TealDonught.png; sourceTree = "<group>"; };
+		6592726C0ED6703B00E4085F /* YellowDonught.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = YellowDonught.png; sourceTree = "<group>"; };
+		6592F0860EC8E84C0027F1E0 /* dist.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = dist.plist; sourceTree = "<group>"; };
+		659B66E80ECCA7B800316C76 /* EnemySpawner.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EnemySpawner.h; sourceTree = "<group>"; };
+		659B66E90ECCA7B800316C76 /* EnemySpawner.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EnemySpawner.m; sourceTree = "<group>"; };
+		659B66EB0ECCAFFC00316C76 /* GreenDonught.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = GreenDonught.png; sourceTree = "<group>"; };
+		659B671E0ECCB29900316C76 /* EnemyOnPath.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EnemyOnPath.h; sourceTree = "<group>"; };
+		659B671F0ECCB29900316C76 /* EnemyOnPath.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EnemyOnPath.m; sourceTree = "<group>"; };
+		659CF3070ECCBCE30079EDEA /* PathOfEnemies.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PathOfEnemies.h; sourceTree = "<group>"; };
+		659CF3080ECCBCE30079EDEA /* PathOfEnemies.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = PathOfEnemies.m; sourceTree = "<group>"; };
+		659CF30B0ECCC5B00079EDEA /* MyPoint.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MyPoint.h; sourceTree = "<group>"; };
+		659CF30C0ECCC5B00079EDEA /* MyPoint.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MyPoint.m; sourceTree = "<group>"; };
+		659E749D0ECC8601005ED874 /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		659E74A20ECC861C005ED874 /* CoreFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreFoundation.framework; path = System/Library/Frameworks/CoreFoundation.framework; sourceTree = SDKROOT; };
+		65B808170ECF9D1E00F2D235 /* GameScreen.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GameScreen.h; sourceTree = "<group>"; };
+		65B808180ECF9D1E00F2D235 /* GameScreen.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GameScreen.m; sourceTree = "<group>"; };
+		65B808FF0ECFAEAA00F2D235 /* BlueDonught.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = BlueDonught.png; sourceTree = "<group>"; };
+		8D1107310486CEB800E47090 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1D60588F0D05DD3D006BFB54 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D60589F0D05DD5A006BFB54 /* Foundation.framework in Frameworks */,
+				1DF5F4E00D08C38300B7A737 /* UIKit.framework in Frameworks */,
+				288765FD0DF74451002DB57D /* CoreGraphics.framework in Frameworks */,
+				659E749E0ECC8601005ED874 /* QuartzCore.framework in Frameworks */,
+				659E74A30ECC861C005ED874 /* CoreFoundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		080E96DDFE201D6D7F000001 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				659B671A0ECCB26800316C76 /* Ships */,
+				65B808160ECF9CB800F2D235 /* ScreenAndSpawn */,
+				1D3623240D0F684500981E51 /* DefenceAppDelegate.h */,
+				1D3623250D0F684500981E51 /* DefenceAppDelegate.m */,
+			);
+			path = Classes;
+			sourceTree = "<group>";
+		};
+		19C28FACFE9D520D11CA2CBB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1D6058910D05DD3D006BFB54 /* Radi-os.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		29B97314FDCFA39411CA2CEA /* CustomTemplate */ = {
+			isa = PBXGroup;
+			children = (
+				654BE2D80EC90DAF00B4E65D /* Images */,
+				080E96DDFE201D6D7F000001 /* Classes */,
+				29B97315FDCFA39411CA2CEA /* Other Sources */,
+				29B97317FDCFA39411CA2CEA /* Resources */,
+				29B97323FDCFA39411CA2CEA /* Frameworks */,
+				19C28FACFE9D520D11CA2CBB /* Products */,
+				6592F0860EC8E84C0027F1E0 /* dist.plist */,
+			);
+			name = CustomTemplate;
+			sourceTree = "<group>";
+		};
+		29B97315FDCFA39411CA2CEA /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				32CA4F630368D1EE00C91783 /* Defence_Prefix.pch */,
+				29B97316FDCFA39411CA2CEA /* main.m */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+		29B97317FDCFA39411CA2CEA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				28AD733E0D9D9553002E5188 /* MainWindow.xib */,
+				8D1107310486CEB800E47090 /* Info.plist */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				659E74A20ECC861C005ED874 /* CoreFoundation.framework */,
+				659E749D0ECC8601005ED874 /* QuartzCore.framework */,
+				1DF5F4DF0D08C38300B7A737 /* UIKit.framework */,
+				1D30AB110D05D00D00671497 /* Foundation.framework */,
+				288765FC0DF74451002DB57D /* CoreGraphics.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		654BE2D80EC90DAF00B4E65D /* Images */ = {
+			isa = PBXGroup;
+			children = (
+				659272730ED670EB00E4085F /* Donughts */,
+			);
+			name = Images;
+			sourceTree = "<group>";
+		};
+		659272730ED670EB00E4085F /* Donughts */ = {
+			isa = PBXGroup;
+			children = (
+				659272670ED6703B00E4085F /* LightPurpleDonught.png */,
+				659272680ED6703B00E4085F /* NeonPurpleDonught.png */,
+				659272690ED6703B00E4085F /* OrangeDonught.png */,
+				6592726A0ED6703B00E4085F /* RedDonught.png */,
+				6592726B0ED6703B00E4085F /* TealDonught.png */,
+				6592726C0ED6703B00E4085F /* YellowDonught.png */,
+				659B66EB0ECCAFFC00316C76 /* GreenDonught.png */,
+				65B808FF0ECFAEAA00F2D235 /* BlueDonught.png */,
+			);
+			name = Donughts;
+			sourceTree = "<group>";
+		};
+		659B671A0ECCB26800316C76 /* Ships */ = {
+			isa = PBXGroup;
+			children = (
+				650D466B0ED61EBD00DC620E /* RotatingPlayer.h */,
+				650D466C0ED61EBD00DC620E /* RotatingPlayer.m */,
+				659B671E0ECCB29900316C76 /* EnemyOnPath.h */,
+				659B671F0ECCB29900316C76 /* EnemyOnPath.m */,
+				659CF3070ECCBCE30079EDEA /* PathOfEnemies.h */,
+				6591BF610ECDD2A30043AE14 /* EnemyRandomDirection.h */,
+				6591BF620ECDD2A30043AE14 /* EnemyRandomDirection.m */,
+				659CF3080ECCBCE30079EDEA /* PathOfEnemies.m */,
+				659CF30B0ECCC5B00079EDEA /* MyPoint.h */,
+				659CF30C0ECCC5B00079EDEA /* MyPoint.m */,
+			);
+			name = Ships;
+			sourceTree = "<group>";
+		};
+		65B808160ECF9CB800F2D235 /* ScreenAndSpawn */ = {
+			isa = PBXGroup;
+			children = (
+				659B66E80ECCA7B800316C76 /* EnemySpawner.h */,
+				659B66E90ECCA7B800316C76 /* EnemySpawner.m */,
+				65B808170ECF9D1E00F2D235 /* GameScreen.h */,
+				65B808180ECF9D1E00F2D235 /* GameScreen.m */,
+			);
+			name = ScreenAndSpawn;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1D6058900D05DD3D006BFB54 /* Defence */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D6058960D05DD3E006BFB54 /* Build configuration list for PBXNativeTarget "Defence" */;
+			buildPhases = (
+				1D60588D0D05DD3D006BFB54 /* Resources */,
+				1D60588E0D05DD3D006BFB54 /* Sources */,
+				1D60588F0D05DD3D006BFB54 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Defence;
+			productName = Defence;
+			productReference = 1D6058910D05DD3D006BFB54 /* Radi-os.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29B97313FDCFA39411CA2CEA /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = C01FCF4E08A954540054247B /* Build configuration list for PBXProject "Defence" */;
+			compatibilityVersion = "Xcode 3.1";
+			hasScannedForEncodings = 1;
+			mainGroup = 29B97314FDCFA39411CA2CEA /* CustomTemplate */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1D6058900D05DD3D006BFB54 /* Defence */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1D60588D0D05DD3D006BFB54 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				28AD733F0D9D9553002E5188 /* MainWindow.xib in Resources */,
+				6592F0870EC8E84C0027F1E0 /* dist.plist in Resources */,
+				659B66EC0ECCAFFC00316C76 /* GreenDonught.png in Resources */,
+				65B809000ECFAEAA00F2D235 /* BlueDonught.png in Resources */,
+				6592726D0ED6703B00E4085F /* LightPurpleDonught.png in Resources */,
+				6592726E0ED6703B00E4085F /* NeonPurpleDonught.png in Resources */,
+				6592726F0ED6703B00E4085F /* OrangeDonught.png in Resources */,
+				659272700ED6703B00E4085F /* RedDonught.png in Resources */,
+				659272710ED6703B00E4085F /* TealDonught.png in Resources */,
+				659272720ED6703B00E4085F /* YellowDonught.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1D60588E0D05DD3D006BFB54 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D60589B0D05DD56006BFB54 /* main.m in Sources */,
+				1D3623260D0F684500981E51 /* DefenceAppDelegate.m in Sources */,
+				659B66EA0ECCA7B800316C76 /* EnemySpawner.m in Sources */,
+				659B67200ECCB29900316C76 /* EnemyOnPath.m in Sources */,
+				659CF3090ECCBCE30079EDEA /* PathOfEnemies.m in Sources */,
+				659CF30D0ECCC5B00079EDEA /* MyPoint.m in Sources */,
+				6591BF630ECDD2A30043AE14 /* EnemyRandomDirection.m in Sources */,
+				65B808190ECF9D1E00F2D235 /* GameScreen.m in Sources */,
+				650D466D0ED61EBD00DC620E /* RotatingPlayer.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1D6058940D05DD3E006BFB54 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = NO;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = Defence_Prefix.pch;
+				INFOPLIST_FILE = Info.plist;
+				PRODUCT_NAME = "Radi-os";
+			};
+			name = Debug;
+		};
+		1D6058950D05DD3E006BFB54 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = YES;
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = Defence_Prefix.pch;
+				INFOPLIST_FILE = Info.plist;
+				PRODUCT_NAME = "Radi-os";
+			};
+			name = Release;
+		};
+		C01FCF4F08A954540054247B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
+				CODE_SIGN_ENTITLEMENTS = dist.plist;
+				CODE_SIGN_IDENTITY = "IPhone Developer: Daniel Barney";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer: Daniel Barney";
+				GCC_C_LANGUAGE_STANDARD = c99;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PREBINDING = NO;
+				"PROVISIONING_PROFILE[sdk=iphoneos*]" = "B750F28D-3422-49B1-B1AC-C263888A0EFF";
+				SDKROOT = iphoneos2.1;
+			};
+			name = Debug;
+		};
+		C01FCF5008A954540054247B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_BIT)";
+				CODE_SIGN_ENTITLEMENTS = dist.plist;
+				CODE_SIGN_IDENTITY = "IPhone Developer: Daniel Barney";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer: Daniel Barney";
+				GCC_C_LANGUAGE_STANDARD = c99;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				PREBINDING = NO;
+				"PROVISIONING_PROFILE[sdk=iphoneos*]" = "B750F28D-3422-49B1-B1AC-C263888A0EFF";
+				SDKROOT = iphoneos2.1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1D6058960D05DD3E006BFB54 /* Build configuration list for PBXNativeTarget "Defence" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D6058940D05DD3E006BFB54 /* Debug */,
+				1D6058950D05DD3E006BFB54 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C01FCF4E08A954540054247B /* Build configuration list for PBXProject "Defence" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C01FCF4F08A954540054247B /* Debug */,
+				C01FCF5008A954540054247B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29B97313FDCFA39411CA2CEA /* Project object */;
+}

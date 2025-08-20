@@ -1,0 +1,269 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 45;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		44C388C811FA832400740845 /* Engine.h in Headers */ = {isa = PBXBuildFile; fileRef = 44C388C211FA82D900740845 /* Engine.h */; };
+		44C388C911FA832400740845 /* Engine.m in Sources */ = {isa = PBXBuildFile; fileRef = 44C388C311FA82D900740845 /* Engine.m */; };
+		44C388E511FA859C00740845 /* EventProxy.m in Sources */ = {isa = PBXBuildFile; fileRef = 44C388DC11FA84D400740845 /* EventProxy.m */; };
+		44C388E611FA859F00740845 /* EventProxy.h in Headers */ = {isa = PBXBuildFile; fileRef = 44C388DB11FA84D400740845 /* EventProxy.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		44C388EE11FA870E00740845 /* Call.h in Headers */ = {isa = PBXBuildFile; fileRef = 44C388EA11FA870E00740845 /* Call.h */; };
+		44C388EF11FA870E00740845 /* Call.m in Sources */ = {isa = PBXBuildFile; fileRef = 44C388EB11FA870E00740845 /* Call.m */; };
+		44CACB5411FBBF02002611D6 /* SplitList.h in Headers */ = {isa = PBXBuildFile; fileRef = 44CACB5011FBBF02002611D6 /* SplitList.h */; };
+		44CACB5511FBBF02002611D6 /* SplitList.m in Sources */ = {isa = PBXBuildFile; fileRef = 44CACB5111FBBF02002611D6 /* SplitList.m */; };
+		44CEDCB91208CCDD00A7AF04 /* Threadable.h in Headers */ = {isa = PBXBuildFile; fileRef = 44CEDCB81208CCDD00A7AF04 /* Threadable.h */; };
+		44CEDCC51208CD4A00A7AF04 /* CoreFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 44CEDCC41208CD4A00A7AF04 /* CoreFoundation.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		32DBCF5E0370ADEE00C91783 /* ThreadableRuntime_Prefix.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ThreadableRuntime_Prefix.pch; sourceTree = "<group>"; };
+		44C388B711FA829300740845 /* libIOSThreadable.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libIOSThreadable.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		44C388C211FA82D900740845 /* Engine.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Engine.h; sourceTree = "<group>"; };
+		44C388C311FA82D900740845 /* Engine.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Engine.m; sourceTree = "<group>"; };
+		44C388DB11FA84D400740845 /* EventProxy.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = EventProxy.h; sourceTree = "<group>"; };
+		44C388DC11FA84D400740845 /* EventProxy.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = EventProxy.m; sourceTree = "<group>"; };
+		44C388EA11FA870E00740845 /* Call.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Call.h; sourceTree = "<group>"; };
+		44C388EB11FA870E00740845 /* Call.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Call.m; sourceTree = "<group>"; };
+		44CACB5011FBBF02002611D6 /* SplitList.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SplitList.h; sourceTree = "<group>"; };
+		44CACB5111FBBF02002611D6 /* SplitList.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SplitList.m; sourceTree = "<group>"; };
+		44CEDCB81208CCDD00A7AF04 /* Threadable.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Threadable.h; sourceTree = "<group>"; };
+		44CEDCC41208CD4A00A7AF04 /* CoreFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreFoundation.framework; path = System/Library/Frameworks/CoreFoundation.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		44C388B511FA829300740845 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44CEDCC51208CD4A00A7AF04 /* CoreFoundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		034768DFFF38A50411DB9C8B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				44C388B711FA829300740845 /* libIOSThreadable.a */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0867D691FE84028FC02AAC07 /* ThreadableRuntime */ = {
+			isa = PBXGroup;
+			children = (
+				08FB77AEFE84172EC02AAC07 /* Classes */,
+				32C88DFF0371C24200C91783 /* Other Sources */,
+				0867D69AFE84028FC02AAC07 /* External Frameworks and Libraries */,
+				034768DFFF38A50411DB9C8B /* Products */,
+			);
+			name = ThreadableRuntime;
+			sourceTree = "<group>";
+		};
+		0867D69AFE84028FC02AAC07 /* External Frameworks and Libraries */ = {
+			isa = PBXGroup;
+			children = (
+				1058C7B0FEA5585E11CA2CBB /* Linked Frameworks */,
+				1058C7B2FEA5585E11CA2CBB /* Other Frameworks */,
+			);
+			name = "External Frameworks and Libraries";
+			sourceTree = "<group>";
+		};
+		08FB77AEFE84172EC02AAC07 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				44CEDCB81208CCDD00A7AF04 /* Threadable.h */,
+				44CACB5011FBBF02002611D6 /* SplitList.h */,
+				44CACB5111FBBF02002611D6 /* SplitList.m */,
+				44C388C211FA82D900740845 /* Engine.h */,
+				44C388C311FA82D900740845 /* Engine.m */,
+				44C388DB11FA84D400740845 /* EventProxy.h */,
+				44C388DC11FA84D400740845 /* EventProxy.m */,
+				44C388EA11FA870E00740845 /* Call.h */,
+				44C388EB11FA870E00740845 /* Call.m */,
+			);
+			name = Classes;
+			sourceTree = "<group>";
+		};
+		1058C7B0FEA5585E11CA2CBB /* Linked Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "Linked Frameworks";
+			sourceTree = "<group>";
+		};
+		1058C7B2FEA5585E11CA2CBB /* Other Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				44CEDCC41208CD4A00A7AF04 /* CoreFoundation.framework */,
+			);
+			name = "Other Frameworks";
+			sourceTree = "<group>";
+		};
+		32C88DFF0371C24200C91783 /* Other Sources */ = {
+			isa = PBXGroup;
+			children = (
+				32DBCF5E0370ADEE00C91783 /* ThreadableRuntime_Prefix.pch */,
+			);
+			name = "Other Sources";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		44C388B311FA829300740845 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44C388E611FA859F00740845 /* EventProxy.h in Headers */,
+				44C388C811FA832400740845 /* Engine.h in Headers */,
+				44C388EE11FA870E00740845 /* Call.h in Headers */,
+				44CACB5411FBBF02002611D6 /* SplitList.h in Headers */,
+				44CEDCB91208CCDD00A7AF04 /* Threadable.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		44C388B611FA829300740845 /* IOSThreadable */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 44C388C111FA82D100740845 /* Build configuration list for PBXNativeTarget "IOSThreadable" */;
+			buildPhases = (
+				44C388B311FA829300740845 /* Headers */,
+				44C388B411FA829300740845 /* Sources */,
+				44C388B511FA829300740845 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IOSThreadable;
+			productName = IOSThreadable;
+			productReference = 44C388B711FA829300740845 /* libIOSThreadable.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0867D690FE84028FC02AAC07 /* Project object */ = {
+			isa = PBXProject;
+			buildConfigurationList = 1DEB918108733D990010E9CD /* Build configuration list for PBXProject "ThreadableRuntime" */;
+			compatibilityVersion = "Xcode 3.1";
+			developmentRegion = English;
+			hasScannedForEncodings = 1;
+			knownRegions = (
+				English,
+				Japanese,
+				French,
+				German,
+			);
+			mainGroup = 0867D691FE84028FC02AAC07 /* ThreadableRuntime */;
+			productRefGroup = 034768DFFF38A50411DB9C8B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				44C388B611FA829300740845 /* IOSThreadable */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		44C388B411FA829300740845 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44C388E511FA859C00740845 /* EventProxy.m in Sources */,
+				44C388C911FA832400740845 /* Engine.m in Sources */,
+				44C388EF11FA870E00740845 /* Call.m in Sources */,
+				44CACB5511FBBF02002611D6 /* SplitList.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1DEB918208733D990010E9CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_64_BIT)";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = "-DIOS_DEVICE=1";
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PREBINDING = NO;
+				SDKROOT = macosx10.6;
+			};
+			name = Debug;
+		};
+		1DEB918308733D990010E9CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_32_64_BIT)";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				PREBINDING = NO;
+				SDKROOT = macosx10.6;
+			};
+			name = Release;
+		};
+		44C388B811FA829400740845 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = NO;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = "IOS_DEVICE=1";
+				PREBINDING = NO;
+				PRODUCT_NAME = IOSThreadable;
+				SDKROOT = iphoneos4.0;
+			};
+			name = Debug;
+		};
+		44C388B911FA829400740845 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_ENABLE_FIX_AND_CONTINUE = NO;
+				PREBINDING = NO;
+				PRODUCT_NAME = IOSThreadable;
+				ZERO_LINK = NO;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1DEB918108733D990010E9CD /* Build configuration list for PBXProject "ThreadableRuntime" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1DEB918208733D990010E9CD /* Debug */,
+				1DEB918308733D990010E9CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		44C388C111FA82D100740845 /* Build configuration list for PBXNativeTarget "IOSThreadable" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				44C388B811FA829400740845 /* Debug */,
+				44C388B911FA829400740845 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0867D690FE84028FC02AAC07 /* Project object */;
+}

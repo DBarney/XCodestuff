@@ -1,0 +1,113 @@
+// !$*UTF8*$!
+{
+	1D6058900D05DD3D006BFB54 /* CoverFloew */ = {
+		activeExec = 0;
+		executables = (
+			44F2F26E1300A39E00B7DC0F /* CoverFloew */,
+		);
+	};
+	28D7ACF70DDB3853001CB0EB /* CoverFloewViewController.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 819}}";
+			sepNavSelRange = "{824, 4}";
+			sepNavVisRange = "{561, 801}";
+		};
+	};
+	29B97313FDCFA39411CA2CEA /* Project object */ = {
+		activeBuildConfigurationName = Debug;
+		activeExecutable = 44F2F26E1300A39E00B7DC0F /* CoverFloew */;
+		activeTarget = 1D6058900D05DD3D006BFB54 /* CoverFloew */;
+		codeSenseManager = 44F2F2811300A3BA00B7DC0F /* Code sense */;
+		executables = (
+			44F2F26E1300A39E00B7DC0F /* CoverFloew */,
+		);
+		perUserDictionary = {
+			PBXConfiguration.PBXFileTableDataSource3.PBXFileTableDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					833,
+					20,
+					48.16259765625,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXPerProjectTemplateStateSaveDate = 318808990;
+			PBXWorkspaceStateSaveDate = 318808990;
+		};
+		perUserProjectItems = {
+			44F2F2791300A3BA00B7DC0F /* PBXBookmark */ = 44F2F2791300A3BA00B7DC0F /* PBXBookmark */;
+			44F2F2861300A49700B7DC0F /* PBXTextBookmark */ = 44F2F2861300A49700B7DC0F /* PBXTextBookmark */;
+		};
+		sourceControlManager = 44F2F2801300A3BA00B7DC0F /* Source Control */;
+		userBuildSettings = {
+		};
+	};
+	44F2F26E1300A39E00B7DC0F /* CoverFloew */ = {
+		isa = PBXExecutable;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		breakpointsEnabled = 0;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		dataTipCustomDataFormattersEnabled = 1;
+		dataTipShowTypeColumn = 1;
+		dataTipSortType = 0;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = CoverFloew;
+		showTypeColumn = 0;
+		sourceDirectories = (
+		);
+	};
+	44F2F2791300A3BA00B7DC0F /* PBXBookmark */ = {
+		isa = PBXBookmark;
+		fRef = 28D7ACF70DDB3853001CB0EB /* CoverFloewViewController.m */;
+	};
+	44F2F2801300A3BA00B7DC0F /* Source Control */ = {
+		isa = PBXSourceControlManager;
+		fallbackIsa = XCSourceControlManager;
+		isSCMEnabled = 0;
+		scmConfiguration = {
+			repositoryNamesForRoots = {
+				"" = "";
+			};
+		};
+	};
+	44F2F2811300A3BA00B7DC0F /* Code sense */ = {
+		isa = PBXCodeSenseManager;
+		indexTemplatePath = "";
+	};
+	44F2F2861300A49700B7DC0F /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 28D7ACF70DDB3853001CB0EB /* CoverFloewViewController.m */;
+		name = "CoverFloewViewController.m: 36";
+		rLen = 4;
+		rLoc = 824;
+		rType = 0;
+		vrLen = 801;
+		vrLoc = 561;
+	};
+}

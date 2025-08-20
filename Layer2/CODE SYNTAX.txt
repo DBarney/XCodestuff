@@ -1,0 +1,25 @@
+in 15 execute if 1+1 then
+2+2;
+else
+do
+var name;
+set name to 1+1;
+end
+
+while 1+1 execute 1+1;
+
+for 1 to 10 by 2 execute 2+2;
+
+new tree;
+destroy tree;
+finish tree;
+
+
+1+1 if 1+1 else 2+2;
+1+1 while 2+2;
+15 in 1+1;
+
+if 1+1 then 1+1
+while 1+1 execute 1+1
+new tree
+destroy tree

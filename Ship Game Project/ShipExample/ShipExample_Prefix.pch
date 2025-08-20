@@ -1,0 +1,19 @@
+//
+// Prefix header for all source files of the 'ShipExample' target in the 'ShipExample' project
+//
+
+#ifdef __OBJC__
+    #import <Foundation/Foundation.h>
+    #import <UIKit/UIKit.h>
+#endif
+
+//#define DEBUG
+
+#ifdef DEBUG
+#define MESSAGE NSLog
+#else
+#define MESSAGE doNothing
+#endif
+
+#define accelerometerUpdateInverval (1.0/10)
+

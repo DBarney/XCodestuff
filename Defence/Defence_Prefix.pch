@@ -1,0 +1,16 @@
+//
+// Prefix header for all source files of the 'Defence' target in the 'Defence' project
+//
+
+#ifdef __OBJC__
+    #import <Foundation/Foundation.h>
+    #import <UIKit/UIKit.h>
+#endif
+
+//#define DEBUG
+
+#ifdef DEBUG
+#define MESSAGE NSLog
+#else
+#define MESSAGE doNothing
+#endif

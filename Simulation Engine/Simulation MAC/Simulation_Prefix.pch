@@ -1,0 +1,16 @@
+//
+// Prefix header for all source files of the 'Simulation' target in the 'Simulation' project.
+//
+
+#ifdef __OBJC__
+    #import <Foundation/Foundation.h>
+#endif
+
+//#define DEBUG
+#define NEEDMESSAGE printf
+
+#ifdef DEBUG
+#define MESSAGE NSLog
+#else
+#define MESSAGE //doNothing
+#endif

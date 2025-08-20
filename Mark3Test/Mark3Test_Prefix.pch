@@ -1,0 +1,7 @@
+//
+// Prefix header for all source files of the 'Mark3Test' target in the 'Mark3Test' project
+//
+
+#ifdef __OBJC__
+    #import <Cocoa/Cocoa.h>
+#endif

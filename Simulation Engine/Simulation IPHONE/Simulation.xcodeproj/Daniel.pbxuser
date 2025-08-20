@@ -1,0 +1,217 @@
+// !$*UTF8*$!
+{
+	1D3623240D0F684500981E51 /* SimulationAppDelegate.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 460}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 480}";
+		};
+	};
+	1D3623250D0F684500981E51 /* SimulationAppDelegate.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 460}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 616}";
+		};
+	};
+	1D6058900D05DD3D006BFB54 /* Simulation */ = {
+		activeExec = 0;
+		executables = (
+			6575453210D433380020394A /* Simulation */,
+		);
+	};
+	28D7ACF70DDB3853001CB0EB /* SimulationViewController.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 884}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 809}";
+		};
+	};
+	29B97313FDCFA39411CA2CEA /* Project object */ = {
+		activeBuildConfigurationName = Debug;
+		activeExecutable = 6575453210D433380020394A /* Simulation */;
+		activeTarget = 1D6058900D05DD3D006BFB54 /* Simulation */;
+		addToTargets = (
+			1D6058900D05DD3D006BFB54 /* Simulation */,
+		);
+		codeSenseManager = 6575454110D433520020394A /* Code sense */;
+		executables = (
+			6575453210D433380020394A /* Simulation */,
+		);
+		perUserDictionary = {
+			PBXConfiguration.PBXFileTableDataSource3.PBXFileTableDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					833,
+					20,
+					48,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXConfiguration.PBXTargetDataSource.PBXTargetDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					793,
+					60,
+					20,
+					48.16259765625,
+					43,
+					43,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXTargetDataSource_PrimaryAttribute,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+				);
+			};
+			PBXPerProjectTemplateStateSaveDate = 282342200;
+			PBXWorkspaceStateSaveDate = 282342200;
+		};
+		perUserProjectItems = {
+			6575455910D43D520020394A /* PBXTextBookmark */ = 6575455910D43D520020394A /* PBXTextBookmark */;
+			6575457910D43EA80020394A /* PBXTextBookmark */ = 6575457910D43EA80020394A /* PBXTextBookmark */;
+			6575457A10D43EA80020394A /* PBXTextBookmark */ = 6575457A10D43EA80020394A /* PBXTextBookmark */;
+			6575458B10D43FD50020394A /* PBXTextBookmark */ = 6575458B10D43FD50020394A /* PBXTextBookmark */;
+			6575458C10D43FD50020394A /* PBXTextBookmark */ = 6575458C10D43FD50020394A /* PBXTextBookmark */;
+			6575459710D440080020394A /* PBXTextBookmark */ = 6575459710D440080020394A /* PBXTextBookmark */;
+		};
+		sourceControlManager = 6575454010D433520020394A /* Source Control */;
+		userBuildSettings = {
+		};
+	};
+	6575453210D433380020394A /* Simulation */ = {
+		isa = PBXExecutable;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		breakpointsEnabled = 0;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		dataTipCustomDataFormattersEnabled = 1;
+		dataTipShowTypeColumn = 1;
+		dataTipSortType = 0;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		dylibVariantSuffix = "";
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = Simulation;
+		showTypeColumn = 0;
+		sourceDirectories = (
+		);
+	};
+	6575453D10D433510020394A /* SimEngine.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 767}}";
+			sepNavSelRange = "{743, 0}";
+			sepNavVisRange = "{361, 682}";
+		};
+	};
+	6575453E10D433510020394A /* SimEngine.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {439, 468}}";
+			sepNavSelRange = "{144, 0}";
+			sepNavVisRange = "{119, 167}";
+		};
+	};
+	6575454010D433520020394A /* Source Control */ = {
+		isa = PBXSourceControlManager;
+		fallbackIsa = XCSourceControlManager;
+		isSCMEnabled = 0;
+		scmConfiguration = {
+			repositoryNamesForRoots = {
+				"" = "";
+			};
+		};
+	};
+	6575454110D433520020394A /* Code sense */ = {
+		isa = PBXCodeSenseManager;
+		indexTemplatePath = "";
+	};
+	6575455910D43D520020394A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 28D7ACF70DDB3853001CB0EB /* SimulationViewController.m */;
+		name = "SimulationViewController.m: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 809;
+		vrLoc = 0;
+	};
+	6575457910D43EA80020394A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 1D3623240D0F684500981E51 /* SimulationAppDelegate.h */;
+		name = "SimulationAppDelegate.h: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 480;
+		vrLoc = 0;
+	};
+	6575457A10D43EA80020394A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 1D3623250D0F684500981E51 /* SimulationAppDelegate.m */;
+		name = "SimulationAppDelegate.m: 1";
+		rLen = 0;
+		rLoc = 0;
+		rType = 0;
+		vrLen = 616;
+		vrLoc = 0;
+	};
+	6575458B10D43FD50020394A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 6575453D10D433510020394A /* SimEngine.h */;
+		name = "SimEngine.h: 35";
+		rLen = 0;
+		rLoc = 743;
+		rType = 0;
+		vrLen = 682;
+		vrLoc = 361;
+	};
+	6575458C10D43FD50020394A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 6575453E10D433510020394A /* SimEngine.m */;
+		name = "SimEngine.m: 21";
+		rLen = 0;
+		rLoc = 264;
+		rType = 0;
+		vrLen = 380;
+		vrLoc = 72;
+	};
+	6575459710D440080020394A /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 6575453E10D433510020394A /* SimEngine.m */;
+		name = "SimEngine.m: 24";
+		rLen = 0;
+		rLoc = 341;
+		rType = 0;
+		vrLen = 387;
+		vrLoc = 72;
+	};
+}

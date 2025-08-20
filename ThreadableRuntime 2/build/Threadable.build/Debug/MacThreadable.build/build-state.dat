@@ -1,0 +1,606 @@
+TMacThreadable
+v7
+r0
+t304972400.336974
+cCheck dependencies
+cSymLink "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/Current" A
+cSymLink "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Resources" Versions/Current/Resources
+cSymLink "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Headers" Versions/Current/Headers
+cSymLink "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/PrivateHeaders" Versions/Current/PrivateHeaders
+cSymLink "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Threadable" Versions/Current/Threadable
+cProcessInfoPlistFile "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/Info.plist" Info.plist
+cCpHeader build/Debug/Threadable.framework/Versions/A/Headers/Threadable.h Threadable.h
+cCpHeader build/Debug/Threadable.framework/Versions/A/PrivateHeaders/Call.h Call.h
+cCpHeader build/Debug/Threadable.framework/Versions/A/PrivateHeaders/Engine.h Engine.h
+cCpHeader build/Debug/Threadable.framework/Versions/A/PrivateHeaders/EventProxy.h EventProxy.h
+cCpHeader build/Debug/Threadable.framework/Versions/A/Headers/SplitList.h SplitList.h
+cCopyStringsFile "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/English.lproj/InfoPlist.strings" English.lproj/InfoPlist.strings
+cProcessPCH /var/folders/gl/glO48oWLEQ8xQzMLJTiJd++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/Threadable_Prefix-dynnqvykaxsqtncukbyijmnffbjz/Threadable_Prefix.pch.gch Threadable_Prefix.pch normal x86_64 objective-c com.apple.compilers.gcc.4_2
+cCompileC build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/Call.o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m" normal x86_64 objective-c com.apple.compilers.gcc.4_2
+cCompileC build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/Engine.o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m" normal x86_64 objective-c com.apple.compilers.gcc.4_2
+cCompileC build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/EventProxy.o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m" normal x86_64 objective-c com.apple.compilers.gcc.4_2
+cCompileC build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/SplitList.o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m" normal x86_64 objective-c com.apple.compilers.gcc.4_2
+cLd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Threadable" normal x86_64
+cTouch "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework"
+
+N/Developer/SDKs/MacOSX10.6.sdk
+c000000004BF4701900000000000000EE
+t1274310681
+s238
+
+N/Developer/SDKs/MacOSX10.6.sdk/System/Library/Frameworks/Cocoa.framework/Cocoa
+c000000004BF4700F0000000000003430
+t1274310671
+s13360
+
+N/Developer/SDKs/MacOSX10.6.sdk/System/Library/Frameworks/Cocoa.framework/Headers/Cocoa.h
+c0000000040C4AA6800000000000001E5
+t1086630504
+s485
+
+N/Developer/SDKs/MacOSX10.6.sdk/System/Library/Frameworks/Foundation.framework/Headers/Foundation.h
+c000000004B90FBB700000000000013E6
+t1267792823
+s5094
+
+N/Developer/SDKs/MacOSX10.6.sdk/usr/include/libkern/OSAtomic.h
+c000000004AC59C810000000000002519
+t1254464641
+s9497
+
+N/Developer/SDKs/MacOSX10.6.sdk/usr/include/mach/mach.h
+c000000004AFD6AD20000000000001057
+t1258121938
+s4183
+
+N/Developer/SDKs/MacOSX10.6.sdk/usr/include/mach/mach_time.h
+c000000004B90BBA70000000000000746
+t1267776423
+s1862
+
+N/Developer/SDKs/MacOSX10.6.sdk/usr/include/unistd.h
+c000000004AC59C82000000000000563E
+t1254464642
+s22078
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/CacheWrapper.h
+c000000004C65AA8000000000000000F6
+t1281731200
+s246
+i<Foundation/Foundation.h>
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/CacheWrapper.m
+c000000004C65AA6200000000000000C4
+t1281731170
+s196
+i"CacheWrapper.h"
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.h
+c000000004C56DF4D00000000000000BE
+t1280761677
+s190
+i<Foundation/Foundation.h>
+i"Threadable.h"
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m
+c000000004C65AC15000000000000047F
+t1281731605
+s1151
+i"Call.h"
+i"EventProxy.h"
+i"Engine.h"
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.h
+c000000004C56DF5700000000000000BF
+t1280761687
+s191
+i<Foundation/Foundation.h>
+i"Threadable.h"
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m
+c000000004C7D49DB0000000000004034
+t1283279323
+s16436
+i"EventProxy.h"
+i"Engine.h"
+i<mach/mach.h>
+i<mach/mach_time.h>
+i<unistd.h>
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/English.lproj/InfoPlist.strings
+c000000004C4F2B3C0000000000000030
+t1280256828
+s48
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.h
+c000000004C65A9210000000000000195
+t1281730849
+s405
+i<Foundation/Foundation.h>
+i"SplitList.h"
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m
+c000000004C65AF090000000000000509
+t1281732361
+s1289
+i"EventProxy.h"
+i"Engine.h"
+i"SplitList.h"
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.h
+c000000004C65AC0000000000000007E1
+t1281731584
+s2017
+i<Foundation/Foundation.h>
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m
+c000000004C65AF810000000000001BC3
+t1281732481
+s7107
+i"SplitList.h"
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h
+c000000004C694D730000000000000A1D
+t1281969523
+s2589
+i"SplitList.h"
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable_Prefix.pch
+c000000004C4F2B3C0000000000000098
+t1280256828
+s152
+i<Cocoa/Cocoa.h>
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework
+t1283279600
+s238
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Headers
+t3
+s24
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/PrivateHeaders
+t3
+s31
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Resources
+t3
+s26
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Threadable
+t3
+s27
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Headers/Call.h
+t1280340402
+s392
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Headers/Engine.h
+t1280340402
+s1252
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Headers/EventProxy.h
+t1280340402
+s392
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Headers/SplitList.h
+t1281731605
+s2017
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Headers/Threadable.h
+t1281969524
+s2589
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/PrivateHeaders/Call.h
+t1281731440
+s190
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/PrivateHeaders/Engine.h
+t1281731440
+s191
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/PrivateHeaders/EventProxy.h
+t1281731440
+s405
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/PrivateHeaders/SplitList.h
+t1280761966
+s1621
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/English.lproj/InfoPlist.strings
+t1281731440
+s92
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/Info.plist
+t1281731440
+s723
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/Threadable.h
+t1280258341
+s165
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Threadable
+t1283279600
+s54000
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/Current
+t3
+s1
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/CacheWrapper.o
+t1281731444
+s5776
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/Call.o
+t1281969524
+s15860
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/Engine.o
+t1283279600
+s64908
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/EventProxy.o
+t1281969524
+s15396
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/SplitList.o
+t1281969381
+s17012
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/Threadable.LinkFileList
+c000000004C65ACE90000000000000231
+t1281731817
+s561
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/StaticAnalyzer/normal/x86_64/Call.plist
+t1280769835
+s276
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/StaticAnalyzer/normal/x86_64/Engine.plist
+t1280769835
+s15302
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/StaticAnalyzer/normal/x86_64/EventProxy.plist
+t1280769835
+s276
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/StaticAnalyzer/normal/x86_64/SplitList.plist
+t1280769835
+s1626
+
+N/var/folders/gl/glO48oWLEQ8xQzMLJTiJd++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/Threadable_Prefix-cxdizkjeeiowzeadwhuxldnfftjg/Threadable_Prefix.pch.pth
+t1280769835
+s8769680
+
+N/var/folders/gl/glO48oWLEQ8xQzMLJTiJd++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/Threadable_Prefix-dynnqvykaxsqtncukbyijmnffbjz/Threadable_Prefix.pch.gch
+t1281731443
+s54265616
+
+NInfo.plist
+c000000004C4F2B3C0000000000000357
+t1280256828
+s855
+
+CAnalyze "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m"
+s302462635.415059
+e302462635.566739
+r1
+xAnalyze
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m
+lSLF07#2@73"Analyze /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m302462635#302462635#0(0"0(0#0#65"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m8605809984#1827"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv LANG en_US.US-ASCII    /Developer/usr/bin/clang -x objective-c -arch x86_64 -fmessage-length=0 -pipe -fdiagnostics-print-source-range-info -std=gnu99 -Wno-trigraphs -fpascal-strings -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/SDKs/MacOSX10.6.sdk -fasm-blocks -mfix-and-continue -mmacosx-version-min=10.6 -gdwarf-2 -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-generated-files.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-own-target-headers.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-all-target-headers.hmap" -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-project-headers.hmap" "-F/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/include" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources/x86_64" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources" -include /var/folders/gl/glO48oWLEQ8xQzMLJTiJd++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/Threadable_Prefix-cxdizkjeeiowzeadwhuxldnfftjg/Threadable_Prefix.pch --analyze "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m" -o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/StaticAnalyzer/normal/x86_64/Call.plist"0#
+
+CAnalyze "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m"
+s302462635.416445
+e302462635.650791
+r1
+xAnalyze
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m
+o/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m:53:17: warning: Potential leak of an object allocated on line 53
+o         Call *aCall = [[[Call alloc] init] retain];
+o                        ^
+oIn file included from /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m:10:
+oIn file included from /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.h:10:
+o/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h:40:9: warning: Instance variable 'executeBlock' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods).
+o         void (^executeBlock)(void);
+o                ^
+o/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h:39:9: warning: Instance variable 'getCurrentTime' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods).
+o         void (^getCurrentTime)(void);
+o                ^
+o/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h:41:9: warning: Instance variable 'finishUp' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods).
+o         void (^finishUp)(void);
+o                ^
+o/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h:34:6: warning: Instance variable 'threads' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods).
+o         int threads;
+o             ^
+o/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h:38:9: warning: Instance variable 'setupUpBlock' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods).
+o         void (^setupUpBlock)(void);
+o                ^
+o6 warnings generated.
+lSLF07#2@75"Analyze /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462635#302462635#0(1855"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m:53:17: warning: Potential leak of an object allocated on line 53         Call *aCall = [[[Call alloc] init] retain];                        ^In file included from /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m:10:In file included from /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.h:10:/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h:40:9: warning: Instance variable 'executeBlock' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods).         void (^executeBlock)(void);                ^/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h:39:9: warning: Instance variable 'getCurrentTime' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods).         void (^getCurrentTime)(void);                ^/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h:41:9: warning: Instance variable 'finishUp' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods).         void (^finishUp)(void);                ^/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h:34:6: warning: Instance variable 'threads' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods).         int threads;             ^/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h:38:9: warning: Instance variable 'setupUpBlock' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods).         void (^setupUpBlock)(void);                ^6 warnings generated.6(0@48"Potential leak of an object allocated on line 53302462635#18446744073709551615#0#8(17@0"302462635#18446744073709551615#0#0(6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#0#0#0#0#0"0(6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#0#0#0#0#1(3@6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#53#2#53#2#6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#53#17#53#35#21@78"Method returns an Objective-C object with a +1 retain count (owning reference)302462635#18446744073709551615#0#0(6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#53#17#0#0#0"1(6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#53#17#53#35#78"Method returns an Objective-C object with a +1 retain count (owning reference)17@0"302462635#18446744073709551615#0#0(6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#0#0#0#0#0"0(6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#0#0#0#0#1(3@6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#53#17#53#35#6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#53#16#53#43#21@65"Reference count incremented. The object now has a +2 retain count302462635#18446744073709551615#0#0(6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#53#16#0#0#0"2(6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#53#16#53#43#6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#53#17#53#35#65"Reference count incremented. The object now has a +2 retain count17@0"302462635#18446744073709551615#0#0(6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#0#0#0#0#0"0(6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#0#0#0#0#1(3@6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#53#16#53#43#6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#55#2#55#13#21@92"Object returned to caller as an owning reference (single retain count transferred to caller)302462635#18446744073709551615#0#0(6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#55#2#0#0#0"2(6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#55#2#55#13#6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#55#9#55#13#92"Object returned to caller as an owning reference (single retain count transferred to caller)17@0"302462635#18446744073709551615#0#0(6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#0#0#0#0#0"0(6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#0#0#0#0#1(3@6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#55#2#55#13#6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#56#1#56#1#21@113"Object allocated on line 53 is no longer referenced after this point and has a retain count of +1 (object leaked)302462635#18446744073709551615#0#0(6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#56#1#0#0#0"1(6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#56#1#56#1#113"Object allocated on line 53 is no longer referenced after this point and has a retain count of +1 (object leaked)6@67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302462060#56#1#0#0#36"Memory (Core Foundation/Objective-C)0(23"Leak of returned object0@143"Instance variable 'threads' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods)302462635#18446744073709551615#0#1(21@143"Instance variable 'threads' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods)302462635#18446744073709551615#0#0(6@71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h302454903#34#6#0#0#0"1(6@71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h302454903#34#6#0#0#143"Instance variable 'threads' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods)6@71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h302454903#34#6#0#0#12"Optimization0(24"Unused instance variable0@148"Instance variable 'setupUpBlock' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods)302462635#18446744073709551615#0#1(21@148"Instance variable 'setupUpBlock' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods)302462635#18446744073709551615#0#0(6@71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h302454903#38#9#0#0#0"1(6@71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h302454903#38#9#0#0#148"Instance variable 'setupUpBlock' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods)6@71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h302454903#38#9#0#0#12"Optimization0(24"Unused instance variable0@150"Instance variable 'getCurrentTime' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods)302462635#18446744073709551615#0#1(21@150"Instance variable 'getCurrentTime' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods)302462635#18446744073709551615#0#0(6@71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h302454903#39#9#0#0#0"1(6@71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h302454903#39#9#0#0#150"Instance variable 'getCurrentTime' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods)6@71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h302454903#39#9#0#0#12"Optimization0(24"Unused instance variable0@148"Instance variable 'executeBlock' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods)302462635#18446744073709551615#0#1(21@148"Instance variable 'executeBlock' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods)302462635#18446744073709551615#0#0(6@71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h302454903#40#9#0#0#0"1(6@71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h302454903#40#9#0#0#148"Instance variable 'executeBlock' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods)6@71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h302454903#40#9#0#0#12"Optimization0(24"Unused instance variable0@144"Instance variable 'finishUp' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods)302462635#18446744073709551615#0#1(21@144"Instance variable 'finishUp' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods)302462635#18446744073709551615#0#0(6@71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h302454903#41#9#0#0#0"1(6@71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h302454903#41#9#0#0#144"Instance variable 'finishUp' in class 'Engine' is never used by the methods in its @implementation (although it may be used by category methods)6@71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h302454903#41#9#0#0#12"Optimization0(24"Unused instance variable0#0#67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m8599134880#1831"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv LANG en_US.US-ASCII    /Developer/usr/bin/clang -x objective-c -arch x86_64 -fmessage-length=0 -pipe -fdiagnostics-print-source-range-info -std=gnu99 -Wno-trigraphs -fpascal-strings -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/SDKs/MacOSX10.6.sdk -fasm-blocks -mfix-and-continue -mmacosx-version-min=10.6 -gdwarf-2 -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-generated-files.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-own-target-headers.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-all-target-headers.hmap" -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-project-headers.hmap" "-F/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/include" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources/x86_64" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources" -include /var/folders/gl/glO48oWLEQ8xQzMLJTiJd++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/Threadable_Prefix-cxdizkjeeiowzeadwhuxldnfftjg/Threadable_Prefix.pch --analyze "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m" -o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/StaticAnalyzer/normal/x86_64/Engine.plist"0#
+
+CAnalyze "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m"
+s302462635.566836
+e302462635.688885
+r1
+xAnalyze
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m
+lSLF07#2@79"Analyze /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m302462635#302462635#0(0"0(0#0#71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m8619010080#1839"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv LANG en_US.US-ASCII    /Developer/usr/bin/clang -x objective-c -arch x86_64 -fmessage-length=0 -pipe -fdiagnostics-print-source-range-info -std=gnu99 -Wno-trigraphs -fpascal-strings -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/SDKs/MacOSX10.6.sdk -fasm-blocks -mfix-and-continue -mmacosx-version-min=10.6 -gdwarf-2 -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-generated-files.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-own-target-headers.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-all-target-headers.hmap" -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-project-headers.hmap" "-F/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/include" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources/x86_64" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources" -include /var/folders/gl/glO48oWLEQ8xQzMLJTiJd++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/Threadable_Prefix-cxdizkjeeiowzeadwhuxldnfftjg/Threadable_Prefix.pch --analyze "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m" -o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/StaticAnalyzer/normal/x86_64/EventProxy.plist"0#
+
+CAnalyze "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m"
+s302462635.650954
+e302462635.803599
+r1
+xAnalyze
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m
+o/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m:175:4:{175:11-175:18}: warning: Value stored to 'prev' is never read
+o                         prev = current;
+o                         ^      ~~~~~~~
+o1 warning generated.
+lSLF07#2@78"Analyze /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m302462635#302462635#0(242"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m:175:4:{175:11-175:18}: warning: Value stored to 'prev' is never read                         prev = current;                         ^      ~~~~~~~1 warning generated.1(0@36"Value stored to 'prev' is never read302462635#18446744073709551615#0#1(21@36"Value stored to 'prev' is never read302462635#18446744073709551615#0#0(6@70"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m302462527#175#4#0#0#0"1(6@70"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m302462527#175#11#175#17#36"Value stored to 'prev' is never read6@70"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m302462527#175#4#0#0#10"Dead store0(15"Dead assignment0#0#70"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m8618184224#1837"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv LANG en_US.US-ASCII    /Developer/usr/bin/clang -x objective-c -arch x86_64 -fmessage-length=0 -pipe -fdiagnostics-print-source-range-info -std=gnu99 -Wno-trigraphs -fpascal-strings -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/SDKs/MacOSX10.6.sdk -fasm-blocks -mfix-and-continue -mmacosx-version-min=10.6 -gdwarf-2 -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-generated-files.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-own-target-headers.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-all-target-headers.hmap" -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-project-headers.hmap" "-F/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/include" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources/x86_64" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources" -include /var/folders/gl/glO48oWLEQ8xQzMLJTiJd++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/Threadable_Prefix-cxdizkjeeiowzeadwhuxldnfftjg/Threadable_Prefix.pch --analyze "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m" -o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/StaticAnalyzer/normal/x86_64/SplitList.plist"0#
+
+CCheck dependencies
+r0
+lSLF07#2@18"Check dependencies304972396#304972396#0(0"0(0#1#0"8622110880#0"0#
+
+CCompileC build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/CacheWrapper.o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/CacheWrapper.m" normal x86_64 objective-c com.apple.compilers.gcc.4_2
+s303424244.126654
+e303424244.269052
+r1
+xCompileC
+xbuild/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/CacheWrapper.o
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/CacheWrapper.m
+xnormal
+xx86_64
+xobjective-c
+xcom.apple.compilers.gcc.4_2
+lSLF07#2@81"Compile /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/CacheWrapper.m303424244#303424244#0(0"0(0#0#73"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/CacheWrapper.m8624523136#1789"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv LANG en_US.US-ASCII    /Developer/usr/bin/gcc-4.2 -x objective-c -arch x86_64 -fmessage-length=0 -pipe -std=gnu99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/SDKs/MacOSX10.6.sdk -mfix-and-continue -mmacosx-version-min=10.6 -gdwarf-2 -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-generated-files.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-own-target-headers.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-all-target-headers.hmap" -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-project-headers.hmap" "-F/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/include" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources/x86_64" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources" -include /var/folders/gl/glO48oWLEQ8xQzMLJTiJd++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/Threadable_Prefix-dynnqvykaxsqtncukbyijmnffbjz/Threadable_Prefix.pch -c "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/CacheWrapper.m" -o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/CacheWrapper.o"0#
+
+CCompileC build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/Call.o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m" normal x86_64 objective-c com.apple.compilers.gcc.4_2
+s303662324.022565
+e303662324.175328
+r1
+xCompileC
+xbuild/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/Call.o
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m
+xnormal
+xx86_64
+xobjective-c
+xcom.apple.compilers.gcc.4_2
+lSLF07#2@73"Compile /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m303662324#303662324#0(0"0(0#0#65"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m8665978304#1773"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv LANG en_US.US-ASCII    /Developer/usr/bin/gcc-4.2 -x objective-c -arch x86_64 -fmessage-length=0 -pipe -std=gnu99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/SDKs/MacOSX10.6.sdk -mfix-and-continue -mmacosx-version-min=10.6 -gdwarf-2 -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-generated-files.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-own-target-headers.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-all-target-headers.hmap" -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-project-headers.hmap" "-F/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/include" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources/x86_64" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources" -include /var/folders/gl/glO48oWLEQ8xQzMLJTiJd++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/Threadable_Prefix-dynnqvykaxsqtncukbyijmnffbjz/Threadable_Prefix.pch -c "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m" -o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/Call.o"0#
+
+CCompileC build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/Engine.o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m" normal x86_64 objective-c com.apple.compilers.gcc.4_2
+s304972396.550635
+e304972400.270256
+r1
+xCompileC
+xbuild/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/Engine.o
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m
+xnormal
+xx86_64
+xobjective-c
+xcom.apple.compilers.gcc.4_2
+lSLF07#2@75"Compile /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m304972396#304972400#0(0"0(0#0#67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m8612026976#1777"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv LANG en_US.US-ASCII    /Developer/usr/bin/gcc-4.2 -x objective-c -arch x86_64 -fmessage-length=0 -pipe -std=gnu99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/SDKs/MacOSX10.6.sdk -mfix-and-continue -mmacosx-version-min=10.6 -gdwarf-2 -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-generated-files.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-own-target-headers.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-all-target-headers.hmap" -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-project-headers.hmap" "-F/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/include" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources/x86_64" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources" -include /var/folders/gl/glO48oWLEQ8xQzMLJTiJd++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/Threadable_Prefix-dynnqvykaxsqtncukbyijmnffbjz/Threadable_Prefix.pch -c "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m" -o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/Engine.o"0#
+
+CCompileC build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/EventProxy.o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m" normal x86_64 objective-c com.apple.compilers.gcc.4_2
+s303662324.175439
+e303662324.336160
+r1
+xCompileC
+xbuild/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/EventProxy.o
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m
+xnormal
+xx86_64
+xobjective-c
+xcom.apple.compilers.gcc.4_2
+lSLF07#2@79"Compile /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m303662324#303662324#0(0"0(0#0#71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m8620395424#1785"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv LANG en_US.US-ASCII    /Developer/usr/bin/gcc-4.2 -x objective-c -arch x86_64 -fmessage-length=0 -pipe -std=gnu99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/SDKs/MacOSX10.6.sdk -mfix-and-continue -mmacosx-version-min=10.6 -gdwarf-2 -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-generated-files.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-own-target-headers.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-all-target-headers.hmap" -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-project-headers.hmap" "-F/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/include" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources/x86_64" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources" -include /var/folders/gl/glO48oWLEQ8xQzMLJTiJd++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/Threadable_Prefix-dynnqvykaxsqtncukbyijmnffbjz/Threadable_Prefix.pch -c "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m" -o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/EventProxy.o"0#
+
+CCompileC build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/SplitList.o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m" normal x86_64 objective-c com.apple.compilers.gcc.4_2
+s303662181.569806
+e303662181.783993
+r1
+xCompileC
+xbuild/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/SplitList.o
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m
+xnormal
+xx86_64
+xobjective-c
+xcom.apple.compilers.gcc.4_2
+lSLF07#2@78"Compile /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m303662181#303662181#0(0"0(0#0#70"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m7020393217055880192#1783"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv LANG en_US.US-ASCII    /Developer/usr/bin/gcc-4.2 -x objective-c -arch x86_64 -fmessage-length=0 -pipe -std=gnu99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/SDKs/MacOSX10.6.sdk -mfix-and-continue -mmacosx-version-min=10.6 -gdwarf-2 -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-generated-files.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-own-target-headers.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-all-target-headers.hmap" -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-project-headers.hmap" "-F/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/include" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources/x86_64" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources" -include /var/folders/gl/glO48oWLEQ8xQzMLJTiJd++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/Threadable_Prefix-dynnqvykaxsqtncukbyijmnffbjz/Threadable_Prefix.pch -c "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m" -o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/SplitList.o"0#
+
+CCopyStringsFile "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/English.lproj/InfoPlist.strings" English.lproj/InfoPlist.strings
+s303424240.351065
+e303424240.398852
+r1
+xCopyStringsFile
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/English.lproj/InfoPlist.strings
+xEnglish.lproj/InfoPlist.strings
+lSLF07#2@36"Copy English.lproj/InfoPlist.strings303424240#303424240#0(0"0(0#0#90"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/English.lproj/InfoPlist.strings8625355360#420"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv ICONV /usr/bin/iconv    /Developer/Library/Xcode/Plug-ins/CoreBuildTasks.xcplugin/Contents/Resources/copystrings --validate --inputencoding utf-8 --outputencoding UTF-16 English.lproj/InfoPlist.strings --outdir "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/English.lproj"0#
+
+CCpHeader build/Debug/Threadable.framework/Versions/A/Headers/Call.h Call.h
+s302033202.029072
+e302033202.056703
+r1
+xCpHeader
+xbuild/Debug/Threadable.framework/Versions/A/Headers/Call.h
+xCall.h
+lSLF07#2@11"Copy Call.h302033202#302033202#0(0"0(0#0#65"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.h8604334368#397"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.h" "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Headers"0#
+
+CCpHeader build/Debug/Threadable.framework/Versions/A/Headers/Engine.h Engine.h
+s302033202.029762
+e302033202.055787
+r1
+xCpHeader
+xbuild/Debug/Threadable.framework/Versions/A/Headers/Engine.h
+xEngine.h
+lSLF07#2@13"Copy Engine.h302033202#302033202#0(0"0(0#0#67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.h8604287904#399"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.h" "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Headers"0#
+
+CCpHeader build/Debug/Threadable.framework/Versions/A/Headers/EventProxy.h EventProxy.h
+s302033202.030283
+e302033202.057655
+r1
+xCpHeader
+xbuild/Debug/Threadable.framework/Versions/A/Headers/EventProxy.h
+xEventProxy.h
+lSLF07#2@17"Copy EventProxy.h302033202#302033202#0(0"0(0#0#71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.h8604272096#403"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.h" "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Headers"0#
+
+CCpHeader build/Debug/Threadable.framework/Versions/A/Headers/SplitList.h SplitList.h
+s303424405.680657
+e303424405.686159
+r1
+xCpHeader
+xbuild/Debug/Threadable.framework/Versions/A/Headers/SplitList.h
+xSplitList.h
+lSLF07#2@16"Copy SplitList.h303424405#303424405#0(0"0(0#0#70"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.h8618867616#402"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.h" "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Headers"0#
+
+CCpHeader build/Debug/Threadable.framework/Versions/A/Headers/Threadable.h Threadable.h
+s303662324.016673
+e303662324.022198
+r1
+xCpHeader
+xbuild/Debug/Threadable.framework/Versions/A/Headers/Threadable.h
+xThreadable.h
+lSLF07#2@17"Copy Threadable.h303662324#303662324#0(0"0(0#0#71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h8708485920#403"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h" "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Headers"0#
+
+CCpHeader build/Debug/Threadable.framework/Versions/A/PrivateHeaders/Call.h Call.h
+s303424240.336706
+e303424240.343206
+r1
+xCpHeader
+xbuild/Debug/Threadable.framework/Versions/A/PrivateHeaders/Call.h
+xCall.h
+lSLF07#2@11"Copy Call.h303424240#303424240#0(0"0(0#0#65"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.h8618634656#404"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.h" "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/PrivateHeaders"0#
+
+CCpHeader build/Debug/Threadable.framework/Versions/A/PrivateHeaders/Engine.h Engine.h
+s303424240.337291
+e303424240.345576
+r1
+xCpHeader
+xbuild/Debug/Threadable.framework/Versions/A/PrivateHeaders/Engine.h
+xEngine.h
+lSLF07#2@13"Copy Engine.h303424240#303424240#0(0"0(0#0#67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.h8620980128#406"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.h" "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/PrivateHeaders"0#
+
+CCpHeader build/Debug/Threadable.framework/Versions/A/PrivateHeaders/EventProxy.h EventProxy.h
+s303424240.337809
+e303424240.350637
+r1
+xCpHeader
+xbuild/Debug/Threadable.framework/Versions/A/PrivateHeaders/EventProxy.h
+xEventProxy.h
+lSLF07#2@17"Copy EventProxy.h303424240#303424240#0(0"0(0#0#71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.h8617090688#410"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.h" "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/PrivateHeaders"0#
+
+CCpHeader build/Debug/Threadable.framework/Versions/A/PrivateHeaders/SplitList.h SplitList.h
+s302454766.135672
+e302454766.147843
+r1
+xCpHeader
+xbuild/Debug/Threadable.framework/Versions/A/PrivateHeaders/SplitList.h
+xSplitList.h
+lSLF07#2@16"Copy SplitList.h302454766#302454766#0(0"0(0#0#70"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.h8617179360#409"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.h" "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/PrivateHeaders"0#
+
+CCpResource build/Debug/Threadable.framework/Versions/A/Resources/Threadable.h Threadable.h
+s301951141.823971
+e301951141.857761
+r1
+xCpResource
+xbuild/Debug/Threadable.framework/Versions/A/Resources/Threadable.h
+xThreadable.h
+lSLF07#2@17"Copy Threadable.h301951141#301951141#0(0"0(0#0#71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h8620632384#405"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h" "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources"0#
+
+CLd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Threadable" normal x86_64
+s304972400.270484
+e304972400.334007
+r1
+xLd
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Threadable
+xnormal
+xx86_64
+lSLF07#2@118"Link /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Threadable304972400#304972400#0(0"0(0#0#0"8612204096#837"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv MACOSX_DEPLOYMENT_TARGET 10.6    /Developer/usr/bin/gcc-4.2 -arch x86_64 -dynamiclib -isysroot /Developer/SDKs/MacOSX10.6.sdk "-L/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug" "-F/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug" -filelist "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Objects-normal/x86_64/Threadable.LinkFileList" -install_name /Users/dan353hehe/Library/Frameworks/Threadable.framework/Versions/A/Threadable -mmacosx-version-min=10.6 -framework Cocoa -single_module -compatibility_version 1 -current_version 1 -o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Threadable"0#
+
+CProcessInfoPlistFile "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/Info.plist" Info.plist
+s303424240.332803
+e303424240.335988
+r1
+xProcessInfoPlistFile
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/Info.plist
+xInfo.plist
+lSLF07#2@18"Process Info.plist303424240#303424240#0(0"0(0#0#69"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Info.plist8602146976#275"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    builtin-infoPlistUtility Info.plist -expandbuildsettings -platform macosx -o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/A/Resources/Info.plist"0#
+
+CProcessPCH /var/folders/gl/glO48oWLEQ8xQzMLJTiJd++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/Threadable_Prefix-cxdizkjeeiowzeadwhuxldnfftjg/Threadable_Prefix.pch.pth Threadable_Prefix.pch normal x86_64 objective-c com.apple.compilers.llvm.clang.1_0.analyzer
+s302462632.217581
+e302462635.414104
+r1
+xProcessPCH
+x/var/folders/gl/glO48oWLEQ8xQzMLJTiJd++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/Threadable_Prefix-cxdizkjeeiowzeadwhuxldnfftjg/Threadable_Prefix.pch.pth
+xThreadable_Prefix.pch
+xnormal
+xx86_64
+xobjective-c
+xcom.apple.compilers.llvm.clang.1_0.analyzer
+lSLF07#2@32"Precompile Threadable_Prefix.pch302462632#302462635#0(0"0(0#0#80"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable_Prefix.pch8615980352#1687"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv LANG en_US.US-ASCII    /Developer/usr/bin/clang -x objective-c-header -arch x86_64 -fmessage-length=0 -pipe -fdiagnostics-print-source-range-info -std=gnu99 -Wno-trigraphs -fpascal-strings -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/SDKs/MacOSX10.6.sdk -fasm-blocks -mfix-and-continue -mmacosx-version-min=10.6 -gdwarf-2 -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-generated-files.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-own-target-headers.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-all-target-headers.hmap" -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-project-headers.hmap" "-F/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/include" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources/x86_64" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources" -c "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable_Prefix.pch" -o /var/folders/gl/glO48oWLEQ8xQzMLJTiJd++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/Threadable_Prefix-cxdizkjeeiowzeadwhuxldnfftjg/Threadable_Prefix.pch.pth0#
+
+CProcessPCH /var/folders/gl/glO48oWLEQ8xQzMLJTiJd++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/Threadable_Prefix-dynnqvykaxsqtncukbyijmnffbjz/Threadable_Prefix.pch.gch Threadable_Prefix.pch normal x86_64 objective-c com.apple.compilers.gcc.4_2
+s303424240.398980
+e303424243.712411
+r1
+xProcessPCH
+x/var/folders/gl/glO48oWLEQ8xQzMLJTiJd++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/Threadable_Prefix-dynnqvykaxsqtncukbyijmnffbjz/Threadable_Prefix.pch.gch
+xThreadable_Prefix.pch
+xnormal
+xx86_64
+xobjective-c
+xcom.apple.compilers.gcc.4_2
+lSLF07#2@32"Precompile Threadable_Prefix.pch303424240#303424243#0(0"0(0#0#80"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable_Prefix.pch8620312096#1651"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv LANG en_US.US-ASCII    /Developer/usr/bin/gcc-4.2 -x objective-c-header -arch x86_64 -fmessage-length=0 -pipe -std=gnu99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/SDKs/MacOSX10.6.sdk -mfix-and-continue -mmacosx-version-min=10.6 -gdwarf-2 -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-generated-files.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-own-target-headers.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-all-target-headers.hmap" -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/Threadable-project-headers.hmap" "-F/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/include" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources/x86_64" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Threadable.build/Debug/MacThreadable.build/DerivedSources" -c "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable_Prefix.pch" -o /var/folders/gl/glO48oWLEQ8xQzMLJTiJd++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/Threadable_Prefix-dynnqvykaxsqtncukbyijmnffbjz/Threadable_Prefix.pch.gch0#
+
+CSymLink "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Headers" Versions/Current/Headers
+s303424240.327330
+e303424240.330179
+r1
+xSymLink
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Headers
+xVersions/Current/Headers
+lSLF07#2@107"Process /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Headers303424240#303424240#0(0"0(0#0#0"8624025184#211"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /bin/ln -sf Versions/Current/Headers "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Headers"0#
+
+CSymLink "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/PrivateHeaders" Versions/Current/PrivateHeaders
+s303424240.328236
+e303424240.331046
+r1
+xSymLink
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/PrivateHeaders
+xVersions/Current/PrivateHeaders
+lSLF07#2@114"Process /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/PrivateHeaders303424240#303424240#0(0"0(0#0#0"8622573632#225"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /bin/ln -sf Versions/Current/PrivateHeaders "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/PrivateHeaders"0#
+
+CSymLink "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Resources" Versions/Current/Resources
+s303424240.322868
+e303424240.328163
+r1
+xSymLink
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Resources
+xVersions/Current/Resources
+lSLF07#2@109"Process /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Resources303424240#303424240#0(0"0(0#0#0"8616553952#215"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /bin/ln -sf Versions/Current/Resources "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Resources"0#
+
+CSymLink "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Threadable" Versions/Current/Threadable
+s303424240.330258
+e303424240.332727
+r1
+xSymLink
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Threadable
+xVersions/Current/Threadable
+lSLF07#2@110"Process /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Threadable303424240#303424240#0(0"0(0#0#0"8605862336#217"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /bin/ln -sf Versions/Current/Threadable "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Threadable"0#
+
+CSymLink "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/Current" A
+s303424240.321827
+e303424240.327231
+r1
+xSymLink
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/Current
+xA
+lSLF07#2@116"Process /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/Current303424240#303424240#0(0"0(0#0#0"8610454816#197"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /bin/ln -sf A "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework/Versions/Current"0#
+
+CTouch "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework"
+s304972400.334109
+e304972400.336936
+r1
+xTouch
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework
+lSLF07#2@97"Touch /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework304972400#304972400#0(0"0(0#0#0"8623068928#184"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    /usr/bin/touch -c "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug/Threadable.framework"0#
+

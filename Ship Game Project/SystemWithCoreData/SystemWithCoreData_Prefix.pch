@@ -1,0 +1,15 @@
+//
+// Prefix header for all source files of the 'SystemWithCoreData' target in the 'SystemWithCoreData' project
+//
+#import <Availability.h>
+
+#ifndef __IPHONE_3_0
+#warning "This project uses features only available in iPhone SDK 3.0 and later."
+#endif
+
+
+#import "ShipExample_Prefix.pch"
+
+#ifdef __OBJC__
+    #import <CoreData/CoreData.h>
+#endif

@@ -1,0 +1,181 @@
+// !$*UTF8*$!
+{
+	1D3623240D0F684500981E51 /* ClockSimulationAppDelegate.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 455}}";
+			sepNavSelRange = "{464, 7}";
+			sepNavVisRange = "{0, 678}";
+		};
+	};
+	1D3623250D0F684500981E51 /* ClockSimulationAppDelegate.m */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1034, 2236}}";
+			sepNavSelRange = "{1276, 0}";
+			sepNavVisRange = "{597, 1103}";
+		};
+	};
+	1D6058900D05DD3D006BFB54 /* ClockSimulation */ = {
+		activeExec = 0;
+		executables = (
+			441AFE91120B9F19003C28C6 /* ClockSimulation */,
+		);
+	};
+	29B97313FDCFA39411CA2CEA /* Project object */ = {
+		activeBuildConfigurationName = Debug;
+		activeExecutable = 441AFE91120B9F19003C28C6 /* ClockSimulation */;
+		activeTarget = 1D6058900D05DD3D006BFB54 /* ClockSimulation */;
+		addToTargets = (
+			1D6058900D05DD3D006BFB54 /* ClockSimulation */,
+		);
+		breakpoints = (
+		);
+		codeSenseManager = 441AFE9E120B9F22003C28C6 /* Code sense */;
+		executables = (
+			441AFE91120B9F19003C28C6 /* ClockSimulation */,
+		);
+		perUserDictionary = {
+			PBXConfiguration.PBXFileTableDataSource3.PBXFileTableDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					833,
+					20,
+					48,
+					43,
+					43,
+					20,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+					PBXFileDataSource_Target_ColumnID,
+				);
+			};
+			PBXConfiguration.PBXTargetDataSource.PBXTargetDataSource = {
+				PBXFileTableDataSourceColumnSortingDirectionKey = "-1";
+				PBXFileTableDataSourceColumnSortingKey = PBXFileDataSource_Filename_ColumnID;
+				PBXFileTableDataSourceColumnWidthsKey = (
+					20,
+					793,
+					60,
+					20,
+					48.16259765625,
+					43,
+					43,
+				);
+				PBXFileTableDataSourceColumnsKey = (
+					PBXFileDataSource_FiletypeID,
+					PBXFileDataSource_Filename_ColumnID,
+					PBXTargetDataSource_PrimaryAttribute,
+					PBXFileDataSource_Built_ColumnID,
+					PBXFileDataSource_ObjectSize_ColumnID,
+					PBXFileDataSource_Errors_ColumnID,
+					PBXFileDataSource_Warnings_ColumnID,
+				);
+			};
+			PBXPerProjectTemplateStateSaveDate = 303146367;
+			PBXWorkspaceStateSaveDate = 303146367;
+		};
+		perUserProjectItems = {
+			441AFEBA120BA292003C28C6 /* PBXBookmark */ = 441AFEBA120BA292003C28C6 /* PBXBookmark */;
+			44CAEAFB1210BD8600D2EDB7 /* PBXTextBookmark */ = 44CAEAFB1210BD8600D2EDB7 /* PBXTextBookmark */;
+			44DEEC691211ADA9008DBEFB /* PBXTextBookmark */ = 44DEEC691211ADA9008DBEFB /* PBXTextBookmark */;
+			44E6B7E212106B0600B32CF4 /* PBXTextBookmark */ = 44E6B7E212106B0600B32CF4 /* PBXTextBookmark */;
+		};
+		sourceControlManager = 441AFE9D120B9F22003C28C6 /* Source Control */;
+		userBuildSettings = {
+		};
+	};
+	441AFE91120B9F19003C28C6 /* ClockSimulation */ = {
+		isa = PBXExecutable;
+		activeArgIndices = (
+		);
+		argumentStrings = (
+		);
+		autoAttachOnCrash = 1;
+		breakpointsEnabled = 1;
+		configStateDict = {
+		};
+		customDataFormattersEnabled = 1;
+		dataTipCustomDataFormattersEnabled = 1;
+		dataTipShowTypeColumn = 1;
+		dataTipSortType = 0;
+		debuggerPlugin = GDBDebugging;
+		disassemblyDisplayState = 0;
+		dylibVariantSuffix = "";
+		enableDebugStr = 1;
+		environmentEntries = (
+		);
+		executableSystemSymbolLevel = 0;
+		executableUserSymbolLevel = 0;
+		libgmallocEnabled = 0;
+		name = ClockSimulation;
+		savedGlobals = {
+		};
+		showTypeColumn = 0;
+		sourceDirectories = (
+		);
+		variableFormatDictionary = {
+		};
+	};
+	441AFE9D120B9F22003C28C6 /* Source Control */ = {
+		isa = PBXSourceControlManager;
+		fallbackIsa = XCSourceControlManager;
+		isSCMEnabled = 0;
+		scmConfiguration = {
+			repositoryNamesForRoots = {
+				"" = "";
+			};
+		};
+	};
+	441AFE9E120B9F22003C28C6 /* Code sense */ = {
+		isa = PBXCodeSenseManager;
+		indexTemplatePath = "";
+	};
+	441AFEBA120BA292003C28C6 /* PBXBookmark */ = {
+		isa = PBXBookmark;
+		fRef = 441AFEA1120BA053003C28C6 /* Arrow.png */;
+	};
+	447F1410120BA5A1008C4DEB /* Threadable.h */ = {
+		uiCtxt = {
+			sepNavIntBoundsRect = "{{0, 0}, {1011, 1911}}";
+			sepNavSelRange = "{0, 0}";
+			sepNavVisRange = "{0, 378}";
+		};
+	};
+	44CAEAFB1210BD8600D2EDB7 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 1D3623250D0F684500981E51 /* ClockSimulationAppDelegate.m */;
+		name = "ClockSimulationAppDelegate.m: 51";
+		rLen = 0;
+		rLoc = 1400;
+		rType = 0;
+		vrLen = 1104;
+		vrLoc = 597;
+	};
+	44DEEC691211ADA9008DBEFB /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 1D3623250D0F684500981E51 /* ClockSimulationAppDelegate.m */;
+		name = "ClockSimulationAppDelegate.m: 48";
+		rLen = 0;
+		rLoc = 1276;
+		rType = 0;
+		vrLen = 1103;
+		vrLoc = 597;
+	};
+	44E6B7E212106B0600B32CF4 /* PBXTextBookmark */ = {
+		isa = PBXTextBookmark;
+		fRef = 1D3623240D0F684500981E51 /* ClockSimulationAppDelegate.h */;
+		name = "ClockSimulationAppDelegate.h: 22";
+		rLen = 7;
+		rLoc = 464;
+		rType = 0;
+		vrLen = 678;
+		vrLoc = 0;
+	};
+}

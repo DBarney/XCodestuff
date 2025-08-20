@@ -1,0 +1,211 @@
+TIOSThreadable
+v7
+r0
+t302803339.838261
+cCheck dependencies
+cCpHeader build/Debug-iphonesimulator/usr/local/include/EventProxy.h EventProxy.h
+cCompileC build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/EventProxy.o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m" normal i386 objective-c com.apple.compilers.gcc.4_2
+cCompileC build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/Engine.o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m" normal i386 objective-c com.apple.compilers.gcc.4_2
+cCompileC build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/Call.o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m" normal i386 objective-c com.apple.compilers.gcc.4_2
+cCompileC build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/SplitList.o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m" normal i386 objective-c com.apple.compilers.gcc.4_2
+cLibtool "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug-iphonesimulator/libIOSThreadable.a" normal i386
+
+N/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.0.sdk
+c000000004C4A39D20000000000000132
+t1279932882
+s306
+
+N/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.0.sdk/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+c000000004BFDFD850000000000236AB0
+t1274936709
+s2321072
+
+N/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.0.sdk/System/Library/Frameworks/Foundation.framework/Headers/Foundation.h
+c000000004BFDFE6E0000000000001466
+t1274936942
+s5222
+
+N/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.0.sdk/usr/include/mach/mach.h
+c000000004A73D4540000000000001057
+t1249104980
+s4183
+
+N/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.0.sdk/usr/include/mach/mach_time.h
+c000000004A73D6540000000000000746
+t1249105492
+s1862
+
+N/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.0.sdk/usr/include/unistd.h
+c000000004A5C14A7000000000000563E
+t1247548583
+s22078
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.h
+c000000004C56DF4D00000000000000BE
+t1280761677
+s190
+i<Foundation/Foundation.h>
+i"Threadable.h"
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m
+c000000004C59C9E4000000000000047F
+t1280952804
+s1151
+i"Call.h"
+i"EventProxy.h"
+i"Engine.h"
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.h
+c000000004C56DF5700000000000000BF
+t1280761687
+s191
+i<Foundation/Foundation.h>
+i"Threadable.h"
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m
+c000000004C5C32080000000000003E4F
+t1281110536
+s15951
+i"EventProxy.h"
+i"Engine.h"
+i<mach/mach.h>
+i<mach/mach_time.h>
+i<unistd.h>
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.h
+c000000004C56E10E0000000000000195
+t1280762126
+s405
+i<Foundation/Foundation.h>
+i"SplitList.h"
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m
+c000000004C5B2EDE00000000000008EC
+t1281044190
+s2284
+i"EventProxy.h"
+i"Engine.h"
+i"SplitList.h"
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.h
+c000000004C5ADA4600000000000007E1
+t1281022534
+s2017
+i<Foundation/Foundation.h>
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m
+c000000004C5B2DF50000000000001BC3
+t1281043957
+s7107
+i"SplitList.h"
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Threadable.h
+c000000004C5B270B00000000000009C9
+t1281042187
+s2505
+i"SplitList.h"
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug-iphonesimulator/libIOSThreadable.a
+t1281110536
+s103696
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug-iphonesimulator/usr/local/include/EventProxy.h
+t1280874270
+s405
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/Call.o
+t1281042423
+s14328
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/Engine.o
+t1281110536
+s55812
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/EventProxy.o
+t1281044294
+s15992
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/IOSThreadable.LinkFileList
+c000000004C58971E0000000000000285
+t1280874270
+s645
+
+N/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/SplitList.o
+t1281044294
+s14872
+
+CCheck dependencies
+r0
+lSLF07#2@18"Check dependencies302803339#302803339#0(0"0(0#1#0"8623563712#0"0#
+
+CCompileC build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/Call.o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m" normal i386 objective-c com.apple.compilers.gcc.4_2
+s302735223.636612
+e302735223.787288
+r1
+xCompileC
+xbuild/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/Call.o
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m
+xnormal
+xi386
+xobjective-c
+xcom.apple.compilers.gcc.4_2
+lSLF07#2@73"Compile /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m302735223#302735223#0(0"0(0#0#65"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m8622072032#2106"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv LANG en_US.US-ASCII    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin/gcc-4.2 -x objective-c -arch i386 -fmessage-length=0 -pipe -std=gnu99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wreturn-type -Wunused-variable -DIOS_DEVICE=1 -D__IPHONE_OS_VERSION_MIN_REQUIRED=30200 -isysroot /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.0.sdk -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/IOSThreadable-generated-files.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/IOSThreadable-own-target-headers.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/IOSThreadable-all-target-headers.hmap" -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/IOSThreadable-project-headers.hmap" "-F/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug-iphonesimulator" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug-iphonesimulator/include" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/DerivedSources/i386" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/DerivedSources" -c "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Call.m" -o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/Call.o"0#
+
+CCompileC build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/Engine.o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m" normal i386 objective-c com.apple.compilers.gcc.4_2
+s302803336.528852
+e302803336.790799
+r1
+xCompileC
+xbuild/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/Engine.o
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m
+xnormal
+xi386
+xobjective-c
+xcom.apple.compilers.gcc.4_2
+lSLF07#2@75"Compile /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m302803336#302803336#0(0"0(0#0#67"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m8621510496#2110"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv LANG en_US.US-ASCII    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin/gcc-4.2 -x objective-c -arch i386 -fmessage-length=0 -pipe -std=gnu99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wreturn-type -Wunused-variable -DIOS_DEVICE=1 -D__IPHONE_OS_VERSION_MIN_REQUIRED=30200 -isysroot /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.0.sdk -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/IOSThreadable-generated-files.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/IOSThreadable-own-target-headers.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/IOSThreadable-all-target-headers.hmap" -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/IOSThreadable-project-headers.hmap" "-F/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug-iphonesimulator" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug-iphonesimulator/include" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/DerivedSources/i386" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/DerivedSources" -c "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/Engine.m" -o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/Engine.o"0#
+
+CCompileC build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/EventProxy.o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m" normal i386 objective-c com.apple.compilers.gcc.4_2
+s302737094.460059
+e302737094.629003
+r1
+xCompileC
+xbuild/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/EventProxy.o
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m
+xnormal
+xi386
+xobjective-c
+xcom.apple.compilers.gcc.4_2
+lSLF07#2@79"Compile /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m302737094#302737094#0(0"0(0#0#71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m8649984352#2118"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv LANG en_US.US-ASCII    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin/gcc-4.2 -x objective-c -arch i386 -fmessage-length=0 -pipe -std=gnu99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wreturn-type -Wunused-variable -DIOS_DEVICE=1 -D__IPHONE_OS_VERSION_MIN_REQUIRED=30200 -isysroot /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.0.sdk -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/IOSThreadable-generated-files.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/IOSThreadable-own-target-headers.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/IOSThreadable-all-target-headers.hmap" -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/IOSThreadable-project-headers.hmap" "-F/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug-iphonesimulator" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug-iphonesimulator/include" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/DerivedSources/i386" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/DerivedSources" -c "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.m" -o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/EventProxy.o"0#
+
+CCompileC build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/SplitList.o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m" normal i386 objective-c com.apple.compilers.gcc.4_2
+s302737094.461379
+e302737094.653359
+r1
+xCompileC
+xbuild/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/SplitList.o
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m
+xnormal
+xi386
+xobjective-c
+xcom.apple.compilers.gcc.4_2
+lSLF07#2@78"Compile /Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m302737094#302737094#0(0"0(0#0#70"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m8646607872#2116"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv LANG en_US.US-ASCII    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin/gcc-4.2 -x objective-c -arch i386 -fmessage-length=0 -pipe -std=gnu99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wreturn-type -Wunused-variable -DIOS_DEVICE=1 -D__IPHONE_OS_VERSION_MIN_REQUIRED=30200 -isysroot /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.0.sdk -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/IOSThreadable-generated-files.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/IOSThreadable-own-target-headers.hmap" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/IOSThreadable-all-target-headers.hmap" -iquote "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/IOSThreadable-project-headers.hmap" "-F/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug-iphonesimulator" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug-iphonesimulator/include" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/DerivedSources/i386" "-I/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/DerivedSources" -c "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/SplitList.m" -o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/SplitList.o"0#
+
+CCpHeader build/Debug-iphonesimulator/usr/local/include/EventProxy.h EventProxy.h
+s302567070.462079
+e302567070.474904
+r1
+xCpHeader
+xbuild/Debug-iphonesimulator/usr/local/include/EventProxy.h
+xEventProxy.h
+lSLF07#2@17"Copy EventProxy.h302567070#302567070#0(0"0(0#0#71"/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.h8592795264#528"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/EventProxy.h" "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug-iphonesimulator/usr/local/include"0#
+
+CLibtool "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug-iphonesimulator/libIOSThreadable.a" normal i386
+s302803336.790904
+e302803336.798243
+r1
+xLibtool
+x/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug-iphonesimulator/libIOSThreadable.a
+xnormal
+xi386
+lSLF07#2@66"Libtool build/Debug-iphonesimulator/libIOSThreadable.a normal i386302803336#302803336#0(0"0(0#0#0"8621792160#854"    cd "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime"    setenv MACOSX_DEPLOYMENT_TARGET 10.6    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin/libtool -static -arch_only i386 -syslibroot /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.0.sdk "-L/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug-iphonesimulator" -filelist "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/ThreadableRuntime.build/Debug-iphonesimulator/IOSThreadable.build/Objects-normal/i386/IOSThreadable.LinkFileList" -framework CoreFoundation -o "/Users/dan353hehe/Working XCode Projects/ThreadableRuntime/build/Debug-iphonesimulator/libIOSThreadable.a"0#
+
